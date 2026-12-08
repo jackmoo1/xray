@@ -1005,17 +1005,76 @@ domain_set:
 domain_suffix_set:
   - 1rtb.com
   - a.market.xiaomi.com
+  - activity-ag.awemeughun.com
   - adintl.cn
   - adx.adwangmai.com
-  - data.hicloud.com
-  - ubixioe.com
-  - vlion.cn
-  - yfanads.com
-  - zhangyuyidong.cn
+  - aeventlog.beacon.qq.com
+  - api.iegadp.qq.com
+  - apm-native.xiaohongshu.com
   - badges.instagram.com
+  - comfylink.com
+  - data.hicloud.com
+  - dig.bdurl.net
+  - dns.alidns.com
+  - doh.pub
   - graph.instagram.com
   - graph-fallback.instagram.com
   - gtm.instagramautomation.com
+  - jomoxc.com
+  - l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
+  - lng.xiaohongshu.com
+  - log3-applog-lf.fqnovel.com
+  - log5-applog-hl.fqnovel.com
+  - log5-applog-lf.fqnovel.com
+  - minigame3-normal-hl.zijieapi.com
+  - minigame3-normal-lf.zijieapi.com
+  - minigame3-normal-lq.zijieapi.com
+  - minigame5-normal-hl.zijieapi.com
+  - minigame5-normal-lf.zijieapi.com
+  - minigame5-normal-lq.zijieapi.com
+  - mon11-misc-hl.fqnovel.com
+  - mon11-misc-lf.fqnovel.com
+  - mon3-misc-lf.fqnovel.com
+  - msync-im1-vip6-std.easemob.com
+  - ndcpp.com
+  - ossnt-errlog.umeng.com
+  - p3-ad-sign.byteimg.com
+  - p6-ad-sign.byteimg.com
+  - p9-ad-sign.byteimg.com
+  - pangle.io
+  - pangolin-sdk-toutiao.com
+  - praisewindow.ugsdk.cn
+  - qrstuvwxyzab.com
+  - rtlog3-applog-hl.fqnovel.com
+  - rtlog3-applog-lf.fqnovel.com
+  - rtlog5-applog-hl.fqnovel.com
+  - rtlog5-applog-lf.fqnovel.com
+  - sf3-ttcdn-tos.pstatp.com
+  - spider-tracker.xiaohongshu.com
+  - tnc0-aliec2.zijieapi.com
+  - tnc0-alisc1.zijieapi.com
+  - tnc3-aliec2.zijieapi.com
+  - tnc3-alisc1.zijieapi.com
+  - tracker.xiaomixiaoai.com
+  - ubixioe.com
+  - v11-reading-ad.qznovelvod.com
+  - v13-reading-ad.qznovelvod.com
+  - v26-reading-ad.qznovelvod.com
+  - v5-bd-daily-reading-ad.qznovelvod.com
+  - v5-reading-ad.qznovelvod.com
+  - v5-se-sjy-daily-reading-ad.qznovelvod.com
+  - v6-reading-ad.qznovelvod.com
+  - v96-reading-ad.qznovelvod.com
+  - v9-reading-ad.qznovelvod.com
+  - vlion.cn
+  - webcast5-open-hl.douyin.com
+  - webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net
+  - wmzfylgdsz.com
+  - wuchuyun.com
+  - xinqiucc.com
+  - ydycdn.com
+  - yfanads.com
+  - zhangyuyidong.cn
 domain_keyword_set:
   - -ad.sm.cn
   - -ad.video.yximgs.com
