@@ -1,4 +1,7 @@
 domain_set:
+  - dig.zjurl.cn
+  - ma.zijieapi.com
+  - pitaya.bytedance.com
   - 1500020991.vodplayer.wxamedia.com
   - 1500022744.vodplayer.wxamedia.com
   - 1500026601.vodplayer.wxamedia.com
@@ -1046,9 +1049,6 @@ domain_suffix_set:
   - minigame5-normal-lf.zijieapi.com
   - minigame5-normal-lq.zijieapi.com
   - mon.zijieapi.com
-  - mon11-misc-hl.fqnovel.com
-  - mon11-misc-lf.fqnovel.com
-  - mon3-misc-lf.fqnovel.com
   - msync-im1-vip6-std.easemob.com
   - ndcpp.com
   - ossnt-errlog.umeng.com
@@ -1073,6 +1073,14 @@ domain_suffix_set:
   - tnc3-alisc1.zijieapi.com
   - toutiaocloud.com
   - toutiaocloud.net
+  - bdgp.cc
+  - bdurl.net
+  - httpdns.bytedance.com
+  - httpdns.volces.com
+  - oceanengine.com
+  - ugsdk.cn
+  - zjurl.cn
+  - zzcdnx.com
   - tracker.xiaomixiaoai.com
   - ubixioe.com
   - v11-reading-ad.qznovelvod.com
@@ -1099,32 +1107,58 @@ domain_keyword_set:
   - -ad.sm.cn
   - -ad.video.yximgs.com
   - -ad.wtzw.com
+  - ads
+  - ad-sign.byteimg,REJECT-TINYGIF,pre-matching
+  - applog
   - applog-hl.fqnovel.com
   - applog-lf.amemv.com
   - applog-lf.fqnovel.com
   - applog-lq.fqnovel.com
   - -be-pack-sign.pglstatp-toutiao.com
+  - bsync
+  - dailygn
   - dy-sourcecdn
+  - gecko
+  - gromore
   - gr-sourcecdn
+  - imapi
+  - luckycat,REJECT-TINYGIF,pre-matching
   - luckycat.byteimg.com
+  - mgsdk-sign,REJECT-TINYGIF,pre-matching
   - mgsdk-sign.byteimg.com
+  - minigame
   - misc-hl.fqnovel.com
   - -misc-lf.amemv.com
   - misc-lf.fqnovel.com
   - misc-lq.fqnovel.com
+  - mon11-misc,REJECT-DROP,pre-matching
+  - mon3-misc,REJECT-DROP,pre-matching
+  - mssdk3-normal
   - netseer-ipaddr-assoc
+  - novelapp.fqnovelvod
+  - novelapp.qznovelvod
   - -open.douyin.com
   - -open-lf.douyin.com
+  - orange-sign,REJECT-TINYGIF,pre-matching
+  - pangolin
+  - polaris3-normal
+  - polaris5-normal
+  - reading-ad
+  - saveu5-normal
+  - searchpstatp
+  - sourcecdn.bytegecko
   - webcastcdn-tos
   - webcast-cdn-tos
   - webcast-gr-sourcecdn
 ip_cidr_set:
   - 111.20.26.186/32
   - 112.84.130.73/32
+  - 112.90.43.196/32
   - 116.142.251.100/32
   - 116.177.251.215/32
   - 120.77.173.114/32
   - 123.56.23.22/32
+  - 139.196.208.61/32
   - 14.29.101.160/32
   - 14.29.101.168/32
   - 14.29.101.169/32
@@ -1132,3 +1166,6 @@ ip_cidr_set:
   - 203.205.137.89/32
   - 218.77.192.51/32
   - 38.190.225.166/32
+  - 8.133.123.144/32
+  - 8.134.240.5/32
+  - 8.134.241.7/32
