@@ -6,6 +6,9 @@ domain_set:
   - 8rn1y79f02-1.algolianet.com
   - a0.app.xiaomi.com
   - aaid.umeng.com
+  - abtest3-misc.zijieapi.com
+  - abtest3-misc-hl.zijieapi.com
+  - abtest3-misc-lf.zijieapi.com
   - abtest-ch.snssdk.com
   - ad.12306.cn
   - ad.51wnl.com
@@ -412,6 +415,7 @@ domain_set:
   - flurry.com
   - fp-it.fengkongcloud.com
   - frontend-perf-service.e.kuaishou.com
+  - frontier100-toutiao-lf.fqnovel.com
   - fxgate.baidu.com
   - g.cn.miaozhen.com
   - g.dtv.cn.miaozhen.com
@@ -528,6 +532,7 @@ domain_set:
   - l6.fancyapi.com
   - launcher.smart-tv.cn
   - launcherimg.smart-tv.cn
+  - lf26-cdn-tos.bytegecko.com
   - lf3-ad-union-sdk.pglstatp-toutiao.com
   - lf6-ad-union-sdk.pglstatp-toutiao.com
   - lf-event-manager.oceanengine.com
@@ -622,6 +627,7 @@ domain_set:
   - mobilead.kuwo.cn
   - mobilelog.kugou.com
   - mobilelog.upqzfile.com
+  - mon.snssdk.com
   - mon.toutiaocloud.net
   - mon11-misc.fqnovel.com
   - mon11-misc-lp.fqnovel.com
@@ -642,6 +648,7 @@ domain_set:
   - msg-cmp.hismarttv.com
   - mssdk.volces.com
   - mssdk.zijieapi.com
+  - mssdk3-normal-lf.zijieapi.com
   - mtj.baidu.com
   - nadvideo2.baidu.com
   - newvoice.chiq5.smart-tv.cn
@@ -1006,21 +1013,27 @@ domain_suffix_set:
   - 1rtb.com
   - a.market.xiaomi.com
   - activity-ag.awemeughun.com
+  - ad.zhuanzhuan.com
   - adintl.cn
+  - ads.zijieapi.com
   - adx.adwangmai.com
   - aeventlog.beacon.qq.com
   - api.iegadp.qq.com
   - apm-native.xiaohongshu.com
   - badges.instagram.com
+  - bytegecko.com,DIRECT
   - comfylink.com
   - data.hicloud.com
   - dig.bdurl.net
   - dns.alidns.com
   - doh.pub
+  - fqnovelvod.com
   - graph.instagram.com
   - graph-fallback.instagram.com
   - gtm.instagramautomation.com
+  - jdjr.jd.com
   - jomoxc.com
+  - jr.jd.com
   - l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
   - lng.xiaohongshu.com
   - log3-applog-lf.fqnovel.com
@@ -1032,6 +1045,7 @@ domain_suffix_set:
   - minigame5-normal-hl.zijieapi.com
   - minigame5-normal-lf.zijieapi.com
   - minigame5-normal-lq.zijieapi.com
+  - mon.zijieapi.com
   - mon11-misc-hl.fqnovel.com
   - mon11-misc-lf.fqnovel.com
   - mon3-misc-lf.fqnovel.com
@@ -1042,6 +1056,7 @@ domain_suffix_set:
   - p6-ad-sign.byteimg.com
   - p9-ad-sign.byteimg.com
   - pangle.io
+  - pangolin.snssdk.com
   - pangolin-sdk-toutiao.com
   - praisewindow.ugsdk.cn
   - qrstuvwxyzab.com
@@ -1050,11 +1065,14 @@ domain_suffix_set:
   - rtlog5-applog-hl.fqnovel.com
   - rtlog5-applog-lf.fqnovel.com
   - sf3-ttcdn-tos.pstatp.com
+  - sjxydc.com
   - spider-tracker.xiaohongshu.com
   - tnc0-aliec2.zijieapi.com
   - tnc0-alisc1.zijieapi.com
   - tnc3-aliec2.zijieapi.com
   - tnc3-alisc1.zijieapi.com
+  - toutiaocloud.com
+  - toutiaocloud.net
   - tracker.xiaomixiaoai.com
   - ubixioe.com
   - v11-reading-ad.qznovelvod.com
@@ -1074,13 +1092,32 @@ domain_suffix_set:
   - xinqiucc.com
   - ydycdn.com
   - yfanads.com
+  - yingt.fun
   - zhangyuyidong.cn
 domain_keyword_set:
+  - -ad.ecombdimg.com
   - -ad.sm.cn
   - -ad.video.yximgs.com
   - -ad.wtzw.com
+  - applog-hl.fqnovel.com
+  - applog-lf.amemv.com
+  - applog-lf.fqnovel.com
+  - applog-lq.fqnovel.com
   - -be-pack-sign.pglstatp-toutiao.com
+  - dy-sourcecdn
+  - gr-sourcecdn
+  - luckycat.byteimg.com
+  - mgsdk-sign.byteimg.com
+  - misc-hl.fqnovel.com
+  - -misc-lf.amemv.com
+  - misc-lf.fqnovel.com
+  - misc-lq.fqnovel.com
   - netseer-ipaddr-assoc
+  - -open.douyin.com
+  - -open-lf.douyin.com
+  - webcastcdn-tos
+  - webcast-cdn-tos
+  - webcast-gr-sourcecdn
 ip_cidr_set:
   - 111.20.26.186/32
   - 112.84.130.73/32
