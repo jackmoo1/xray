@@ -85,8 +85,6 @@ stun?.l.google.com = server:syslib
 *.gtimg.cn = server:https://doh.pub/dns-query
 *.idqqimg.com = server:https://doh.pub/dns-query
 *.cdn-go.cn = server:https://doh.pub/dns-query 
-*.smtcdns.com = server:https://doh.pub/dns-query 
-*.smtcdns.net = server:https://doh.pub/dns-query 
 url.cn = server:https://doh.pub/dns-query 
 
 # > 百度
