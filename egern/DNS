@@ -72,7 +72,6 @@ stun?.l.google.com = server:syslib
 *.tencentcloudapi.com = server:https://doh.pub/dns-query 
 *.tencentcloudcr.com = server:https://doh.pub/dns-query 
 *.tencentcloudmarket.com = server:https://doh.pub/dns-query
-*.qq.com = server:https://doh.pub/dns-query 
 *.qlogo.cn = server:https://doh.pub/dns-query 
 *.qpic.cn = server:https://doh.pub/dns-query
 *.wx.qq.com = server:https://doh.pub/dns-query 
