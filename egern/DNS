@@ -38,7 +38,6 @@ stun?.l.google.com = server:syslib
 # > 阿里云
 *.aliyun.* = server:quic://dns.alidns.com 
 *.aliyuncdn.* = server:quic://dns.alidns.com 
-*.aliyuncs.com = server:quic://dns.alidns.com 
 *.aliyunddos????.com = server:quic://dns.alidns.com 
 *.aliyundrive.com = server:quic://dns.alidns.com 
 *.aliyundun.com = server:quic://dns.alidns.com 
