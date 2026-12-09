@@ -75,7 +75,6 @@ stun?.l.google.com = server:syslib
 *.qq.com = server:https://doh.pub/dns-query 
 *.qlogo.cn = server:https://doh.pub/dns-query 
 *.qpic.cn = server:https://doh.pub/dns-query
-*.weixin.qq.com = server:https://doh.pub/dns-query 
 *.wx.qq.com = server:https://doh.pub/dns-query 
 *.weixin.com = server:https://doh.pub/dns-query 
 *.wechat.com = server:https://doh.pub/dns-query
