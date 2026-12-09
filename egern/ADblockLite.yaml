@@ -1120,7 +1120,6 @@ domain_keyword_set:
   - gecko
   - gromore
   - gr-sourcecdn
-  - imapi
   - luckycat,REJECT-TINYGIF,pre-matching
   - luckycat.byteimg.com
   - mgsdk-sign,REJECT-TINYGIF,pre-matching
