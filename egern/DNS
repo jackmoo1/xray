@@ -25,7 +25,6 @@ stun?.l.google.com = server:syslib
 *.alibaba.com.cn = server:quic://dns.alidns.com 
 *.china.alibaba.com = server:quic://dns.alidns.com 
 *.1688.com = server:quic://dns.alidns.com 
-*.taobao.com = server:quic://dns.alidns.com 
 *.tbcache.com = server:quic://dns.alidns.com 
 *.tmall.com = server:quic://dns.alidns.com
 *.alikunlun.com = server:quic://dns.alidns.com 
@@ -51,7 +50,6 @@ stun?.l.google.com = server:syslib
 *.alipaydns.com = server:quic://dns.alidns.com 
 *.alipayeshop.com = server:quic://dns.alidns.com 
 *.alipaylog.com = server:quic://dns.alidns.com 
-*.alipayobjects.com = server:quic://dns.alidns.com 
 *.alipay-eco.com = server:quic://dns.alidns.com 
 
 # > 腾讯
