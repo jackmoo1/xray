@@ -1107,7 +1107,6 @@ domain_keyword_set:
   - -ad.wtzw.com
   - ads
   - ad-sign.byteimg,REJECT-TINYGIF,pre-matching
-  - applog
   - applog-hl.fqnovel.com
   - applog-lf.amemv.com
   - applog-lf.fqnovel.com
