@@ -61,8 +61,8 @@ DOMAIN-SUFFIX,mintegral.com,REJECT
 DOMAIN-SUFFIX,pangle.io,REJECT
 
 [URL Rewrite]
-^https?:\/\/api\.(twitter|x)\.com\/1\.1\/ads\/ - reject-dict
-^https?:\/\/api\.(twitter|x)\.com\/1\.1\/live_pipeline\/ - reject-dict
+^https?:\/\/api\.(twitter|x)\.com\/1\.1\/ads\/ - reject
+^https?:\/\/api\.(twitter|x)\.com\/1\.1\/live_pipeline\/ - reject
 
 [Script]
 X-AdBlock = type=http-response, pattern=^https?:\/\/(api\.(twitter|x)\.com|((www|mobile|m)\.)?(x|twitter)\.com)\/(i\/api\/)?graphql\/[-_A-Za-z0-9]+\/(HomeTimeline|HomeLatestTimeline|HomeTimelineUrt|SearchTimeline|UserTweets|UserTweetsAndReplies|UserMedia|TweetDetail|BookmarkSearchTimeline|Bookmarks|Likes|ListLatestTweetsTimeline|ListTweetsTimeline|CommunityTweetsTimeline|CommunityMediaTimeline|ConnectTabTimeline|GenericTimelineById|ViewerTimeline|TimelineHome|TimelineHomeLatest|HomeTimelineV2|HomeLatestTimelineV2|ViewerHomeTimeline)(\?|$), requires-body=1, max-size=-1, script-path=https://raw.githubusercontent.com/xiaoyinge/Shadowrocket-X-AdBlock/main/x_ads.js
