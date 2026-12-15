@@ -69,4 +69,4 @@ X-AdBlock = type=http-response, pattern=^https?:\/\/(api\.(twitter|x)\.com|((www
 IG-AdBlock = type=http-response, pattern=^https?:\/\/(i|www)\.instagram\.com\/(api\/v1\/(feed|discover|clips|explore|tags)\/|(api\/)?graphql), requires-body=1, max-size=-1, script-path=https://raw.githubusercontent.com/xiaoyinge/Shadowrocket-X-AdBlock/main/ig_ads.js
 
 [MITM]
-hostname = %APPEND% api.x.com, api.twitter.com, i.instagram.com
+hostname = %APPEND% www.instagram.com, instagram.com, www.facebook.com, web.facebook.com, m.facebook.com, mbasic.facebook.com, an.facebook.com, ads.facebook.com, pixel.facebook.com
