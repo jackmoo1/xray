@@ -330,7 +330,6 @@ domain_set:
   - cdn.iads.unitychina.cn
   - cdn.liftoff-creatives.io
   - cdn.ynuf.aliapp.org
-  - cdn-ad.wtzw.com
   - cdn-ads.oss-cn-shanghai.aliyuncs.com
   - cdn-f.adsmoloco.com
   - cdn-plugin-sync-upgrade-juui.hismarttv.com
@@ -489,12 +488,9 @@ domain_set:
   - iadmusicmat.music.126.net
   - iadsdk.apple.com
   - ifacelog.iqiyi.com
-  - if-normal-gr-sourcecdn.bytegecko.com
   - ifs.tanx.com
-  - if-webcast-gr-sourcecdn.bytegecko.com
   - ii.gdt.qq.com
   - image.hpplay.cn
-  - image-ad.sm.cn
   - images.outbrainimg.com
   - imdns.hpplay.cn
   - img.adnyg.com.w.kunlungr.com
@@ -632,9 +628,7 @@ domain_set:
   - mobilelog.upqzfile.com
   - mon.snssdk.com
   - mon.toutiaocloud.net
-  - mon11-misc.fqnovel.com
   - mon11-misc-lp.fqnovel.com
-  - mon3-misc.fqnovel.com
   - monitor.adxsenmeng.com
   - monitor.music.qq.com
   - monitor.uu.qq.com
@@ -651,7 +645,6 @@ domain_set:
   - msg-cmp.hismarttv.com
   - mssdk.volces.com
   - mssdk.zijieapi.com
-  - mssdk3-normal-lf.zijieapi.com
   - mtj.baidu.com
   - nadvideo2.baidu.com
   - newvoice.chiq5.smart-tv.cn
@@ -682,23 +675,17 @@ domain_set:
   - p.l.qq.com
   - p.s.360.cn
   - p11-webcast-sign.douyinpic.com
-  - p1-be-pack-sign.pglstatp-toutiao.com
   - p1-lm.adkwai.com
-  - p2-be-pack-sign.pglstatp-toutiao.com
   - p2-lm.adkwai.com
   - p2pchunk-table.douyucdn.cn
   - p2plive-ali.douyucdn.cn
   - p2pupdate.gamedl.qq.com
   - p2pupgrade.gamedl.qq.com
-  - p3-be-pack-sign.pglstatp-toutiao.com
   - p3-developer.bytemaimg.com
   - p3-lm.adkwai.com
   - p3-tt.byteimg.com
   - p3-webcast-sign.douyinpic.com
-  - p4-be-pack-sign.pglstatp-toutiao.com
-  - p5-be-pack-sign.pglstatp-toutiao.com
   - p66-ad.adkwai.com
-  - p6-be-pack-sign.pglstatp-toutiao.com
   - pagead2.googleadservices.com
   - pagead2.googlesyndication.com
   - pangolin-sdk-toutiao-b.com
@@ -942,19 +929,15 @@ domain_set:
   - v.110route.cn
   - v.adintl.cn
   - v.adx.hubcloud.com.cn
-  - v1-ad.video.yximgs.com
   - v2.gdt.qq.com
   - v2.reachmax.cn
-  - v2-ad.video.yximgs.com
   - v2-api-channel-launcher.hismarttv.com
   - v2mi.gdt.qq.com
   - v3.gdt.qq.com
-  - v3-ad.video.yximgs.com
   - vd6.l.qq.com
   - vi.l.qq.com
   - video.dispatch.tc.qq.com
   - video.market.xiaomi.com
-  - video-ad.sm.cn
   - video-dsp.pddpic.com
   - vipauth.hpplay.cn
   - vipgslb.hpplay.cn
@@ -1024,6 +1007,8 @@ domain_suffix_set:
   - api.iegadp.qq.com
   - apm-native.xiaohongshu.com
   - badges.instagram.com
+  - bdgp.cc
+  - bdurl.net
   - bytegecko.com,DIRECT
   - comfylink.com
   - data.hicloud.com
@@ -1034,35 +1019,22 @@ domain_suffix_set:
   - graph.instagram.com
   - graph-fallback.instagram.com
   - gtm.instagramautomation.com
+  - httpdns.bytedance.com
+  - httpdns.volces.com
   - jdjr.jd.com
   - jomoxc.com
   - jr.jd.com
   - l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
   - lng.xiaohongshu.com
-  - log3-applog-lf.fqnovel.com
-  - log5-applog-hl.fqnovel.com
-  - log5-applog-lf.fqnovel.com
-  - minigame3-normal-hl.zijieapi.com
-  - minigame3-normal-lf.zijieapi.com
-  - minigame3-normal-lq.zijieapi.com
-  - minigame5-normal-hl.zijieapi.com
-  - minigame5-normal-lf.zijieapi.com
-  - minigame5-normal-lq.zijieapi.com
   - mon.zijieapi.com
   - msync-im1-vip6-std.easemob.com
+  - ndcpp.com
   - ossnt-errlog.umeng.com
-  - p3-ad-sign.byteimg.com
-  - p6-ad-sign.byteimg.com
-  - p9-ad-sign.byteimg.com
   - pangle.io
   - pangolin.snssdk.com
   - pangolin-sdk-toutiao.com
   - praisewindow.ugsdk.cn
   - qrstuvwxyzab.com
-  - rtlog3-applog-hl.fqnovel.com
-  - rtlog3-applog-lf.fqnovel.com
-  - rtlog5-applog-hl.fqnovel.com
-  - rtlog5-applog-lf.fqnovel.com
   - sf3-ttcdn-tos.pstatp.com
   - sjxydc.com
   - spider-tracker.xiaohongshu.com
@@ -1072,15 +1044,9 @@ domain_suffix_set:
   - tnc3-alisc1.zijieapi.com
   - toutiaocloud.com
   - toutiaocloud.net
-  - bdgp.cc
-  - bdurl.net
-  - httpdns.bytedance.com
-  - httpdns.volces.com
-  - ugsdk.cn
-  - zjurl.cn
-  - zzcdnx.com
   - tracker.xiaomixiaoai.com
   - ubixioe.com
+  - ugsdk.cn
   - v11-reading-ad.qznovelvod.com
   - v13-reading-ad.qznovelvod.com
   - v26-reading-ad.qznovelvod.com
@@ -1100,13 +1066,14 @@ domain_suffix_set:
   - yfanads.com
   - yingt.fun
   - zhangyuyidong.cn
+  - zjurl.cn
+  - zzcdnx.com
 domain_keyword_set:
   - -ad.ecombdimg.com
   - -ad.sm.cn
   - -ad.video.yximgs.com
   - -ad.wtzw.com
-  - ads
-  - ad-sign.byteimg,REJECT-TINYGIF,pre-matching
+  - ad-sign.byteimg
   - applog-hl.fqnovel.com
   - applog-lf.amemv.com
   - applog-lf.fqnovel.com
@@ -1118,25 +1085,22 @@ domain_keyword_set:
   - gecko
   - gromore
   - gr-sourcecdn
-  - luckycat,REJECT-TINYGIF,pre-matching
   - luckycat.byteimg.com
-  - mgsdk-sign,REJECT-TINYGIF,pre-matching
-  - mgsdk-sign.byteimg.com
+  - mgsdk-sign
   - minigame
   - misc-hl.fqnovel.com
   - -misc-lf.amemv.com
   - misc-lf.fqnovel.com
   - misc-lq.fqnovel.com
-  - mon11-misc,REJECT-DROP,pre-matching
-  - mon3-misc,REJECT-DROP,pre-matching
+  - mon11-misc.fqnovel.com
+  - mon3-misc
   - mssdk3-normal
   - netseer-ipaddr-assoc
   - novelapp.fqnovelvod
   - novelapp.qznovelvod
   - -open.douyin.com
   - -open-lf.douyin.com
-  - orange-sign,REJECT-TINYGIF,pre-matching
-  - pangolin
+  - orange-sign
   - polaris3-normal
   - polaris5-normal
   - reading-ad
@@ -1144,7 +1108,6 @@ domain_keyword_set:
   - sourcecdn.bytegecko
   - webcastcdn-tos
   - webcast-cdn-tos
-  - webcast-gr-sourcecdn
 ip_cidr_set:
   - 111.20.26.186/32
   - 112.84.130.73/32
