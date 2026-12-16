@@ -1,110 +1,94 @@
-#!name=番茄小说 & 红果短剧 去广告
-#!desc=v1.6.2：在 v1.6.1 基础上修复漫剧视频加载失败——MITM 名单删掉 *.fqnovelvod.com 与 *.ixigua.com；v1.6.1 删掉的三条规则拦不到 v*-reading-video.fqnovelvod.com 这个正片域名，真正卡住它的是 MITM 解密触发证书绑定失败，导致 App 一秒重试几百次。视频广告仍由 reading-ad 关键词规则在域名层单独拦截。
-#!category=广告拦截
-#!author=Muse（规则集来源：budongshi-bds）
-#!version=1.6.2
-#!date=2026-11-27
+#!name = 红果短剧 · Diagnostic 广告与直播诊断
+#!desc = 同步正式版 50 条规则；临时追加 IPA 候选与原有共 30 个精确 MITM 主机。只输出脱敏类别/结构，不上传、不改响应；不是直播插播修复。与正式版二选一，测试结束停用。
+#!author = Laincat
+#!homepage = https://github.com/laincat/Rules/blob/main/Surge/Advertising/readme.md
+#!category = Laincat
+
+# 版本 2026.12.03.5；仅短期诊断，最长两天后手动停用，不会自动关闭 MITM。
+# 规则来源及许可见 HongGuo.sgmodule；保留正式版域名规则，仅在 is.snssdk.com 的 REJECT 前追加设置路径例外。
+# 与其他模块同用时核对生效规则/脚本优先级；pre-matching 仍可能提前匹配。
+# MITM 按主机生效，包括同主机其他应用/账号业务；脚本只输出固定主机与类别。
+# request 脚本不读取正文/头；response 只在明确候选 API 上做有界 JSON 结构检查。
+# IM 轮询、WSS、资源只输出请求类别，不缓冲/检查消息、图片、脚本或媒体正文。
+# WSS 标签最多证明请求层候选，不能证明握手成功或读取到 WebSocket 帧。
+# 请求/结构/失败日志均按 control、ad、background 分池，资源/消息/未知不会抢占控制候选额度。
+# 控制请求96条/日、同端点5秒；控制结构48条/日、同端点/状态/结构10秒，不跨端点冷却。
+# 广告请求48条/日(1秒/同端点60秒)，背景请求48条/日(1秒/同端点5分钟)；广告结构24条/日(60秒/同结构30分钟)。
+# 新直播结构字段仅为待验证名称，记录存在/类型/计数，不证明它们控制跳转。
+# webcast5-open-lf.douyin.com 来自实际QUIC主机记录；加入后是否回退TCP/成功解密需真机验证。
+# 不输出原始 URL/路径、查询、头、字段值、账号标识或正文；不发网络请求。
+# 失败/限额原因另有每池 24 条/日的固定脱敏采样；不要以缺失响应推断拦截原因。
+# 日志预算耗尽不会关闭 MITM/响应缓冲；并发存储非原子，限频与计数为尽力而为。
+# 只追加精确主机，不设置 MITM 全局开关、不安装证书、不改变 TLS 验证。
+# 证书固定、无法播放或请求失败时停用本模块、恢复正式版，不关闭 TLS 验证。
+# 只导出本模块请求/响应脚本日志，摘要为可选辅助；不要分享完整抓包、请求详情或配置文件。
 
 [Rule]
-# ========== v1.6 新增：视频广告专属通道（实测定位，与正片域名分开） ==========
-# 广告视频走 v*-reading-ad.qznovelvod.com，正片走 v*-reading-video.qznovelvod.com，拦此不伤正片
-DOMAIN-KEYWORD,reading-ad,REJECT
 
-# ========== URL 路径规则（需 MITM 解密对应域名才对 HTTPS 生效） ==========
-URL-REGEX,^https?:\/\/.+\.pangolin-sdk-toutiao\.com\/api\/ad\/union\/sdk\/(get_ads|stats|settings)\/,REJECT
-URL-REGEX,^https?:\/\/.+\.(pglstatp-toutiao|pstatp)\.com\/(obj|img)\/(ad-app-package|ad)\/.+,REJECT
-URL-REGEX,^https?:\/\/.+\.(pglstatp-toutiao|pstatp)\.com\/(obj|img)\/web\.business\.image\/.+,REJECT
-URL-REGEX,^https?:\/\/.+\.(pglstatp-toutiao|pstatp)\.com\/obj\/ad-pattern\/renderer,REJECT
-URL-REGEX,^https?:\/\/gurd\.snssdk\.com\/src\/server\/v3\/package,REJECT
-URL-REGEX,^https?:\/\/.+\.byteimg.com/tos-cn-i-1yzifmftcy\/(.+)-jpeg\.jpeg,REJECT
-URL-REGEX,^https?:\/\/.+\.pstatp\.com\/obj\/mosaic-legacy\/.+\?from\=ad,REJECT
-URL-REGEX,^https?:\/\/.+\.pstatp\.com\/bytecom\/resource\/track-log\/src\/.+,REJECT
-URL-REGEX,^https?:\/\/.+\.snssdk\.com\/api\/ad\/.+,REJECT
-URL-REGEX,^http:\/\/.+\.byteimg\.com\/ad-app-package,REJECT
-URL-REGEX,^http:\/\/.+\.byteimg\.com\/web\.business\.image,REJECT
-URL-REGEX,^https?:\/\/.+?\.snssdk\.com\/motor\/operation\/activity\/display\/config\/V2\/,REJECT
-# v1.6.1：删除下方的 /video/ 路径拦截（漫剧正片也走 /video/ 路径，会被误杀；广告视频由 reading-ad 关键词规则拦）
+# 穿山甲广告请求与素材。
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+# 将上游 pangolin 关键词收窄到 DSP 域名。
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-WILDCARD,api-access.pangolin-sdk-toutiao*.com,REJECT
+DOMAIN-WILDCARD,log-api.pangolin-sdk-toutiao*.com,REJECT
 
-# ========== 主业务直连兜底（v1.3 起保留，防主配置误杀） ==========
-DOMAIN-SUFFIX,fqnovel.com,DIRECT
-DOMAIN-SUFFIX,snssdk.com,DIRECT
-DOMAIN-SUFFIX,zijieapi.com,DIRECT
-DOMAIN-SUFFIX,ixigua.com,DIRECT
-
-# ========== 域名规则（原版顺序） ==========
-DOMAIN,rmc.bytedance.com,DIRECT
-DOMAIN,p6-ad-sign.byteimg.com,REJECT
-DOMAIN,p9-ad-sign.byteimg.com,REJECT
-DOMAIN-SUFFIX,byteimg.com,DIRECT
+# 埋点 / 上报；如影响功能可注释本组。
+DOMAIN,mon.toutiaocloud.net,REJECT
+DOMAIN,mon.toutiaocloud.com,REJECT
 DOMAIN,i.snssdk.com,REJECT
 DOMAIN,i-lq.snssdk.com,REJECT
-DOMAIN,dig.bdurl.net,REJECT
-DOMAIN,activity-ag.awemeughun.com,REJECT
-DOMAIN,mcs.snssdk.com,REJECT
-DOMAIN,tnc3-alisc1.snssdk.com,REJECT
-DOMAIN,security-lq.snssdk.com,REJECT
-DOMAIN,tnc3-aliec2.snssdk.com,REJECT
+URL-REGEX,^https://is\.snssdk\.com/service/settings/v3/(?:\?[^#]*)?$,DIRECT
 DOMAIN,is.snssdk.com,REJECT
-DOMAIN,v6-novelapp.ixigua.com,REJECT
-DOMAIN-WILDCARD,*default.ixigua.com,REJECT
-DOMAIN,msync-im1-vip6-std.easemob.com,REJECT
-DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT
-DOMAIN,api.iegadp.qq.com,REJECT
-DOMAIN,sf3-ttcdn-tos.pstatp.com,REJECT
-DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
-DOMAIN-SUFFIX,byteorge.com,REJECT
-#DOMAIN-SUFFIX,bytegoofy.com,REJECT
-IP-CIDR,49.71.37.101/32,REJECT,no-resolve
-IP-CIDR,117.71.105.23/32,REJECT,no-resolve
-IP-CIDR,218.94.207.205/32,REJECT,no-resolve
-IP-CIDR,117.92.229.188/32,REJECT,no-resolve
-IP-CIDR,101.36.166.16/32,REJECT,no-resolve
-IP-CIDR,180.96.2.114/32,REJECT,no-resolve
-DOMAIN-SUFFIX,hongguoapp.com,REJECT
-DOMAIN-SUFFIX,hongguosdk.com,REJECT
-DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
-DOMAIN-KEYWORD,ad-union-sdk,REJECT
-DOMAIN-KEYWORD,be-pack,REJECT
-DOMAIN-KEYWORD,hongguo.ad,REJECT
-DOMAIN-SUFFIX,ad.pangle.cn,REJECT
-DOMAIN-SUFFIX,ad.pangolin.cn,REJECT
-DOMAIN-KEYWORD,tnc.snssdk,REJECT
-DOMAIN-SUFFIX,hongguo.com,DIRECT
-DOMAIN-SUFFIX,hongguo.douyin.com,DIRECT
-DOMAIN-SUFFIX,pstatp.com,DIRECT
-DOMAIN,zlink.ugsdk.cn,REJECT
-DOMAIN,mon.toutiaocloud.net,REJECT
-DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com,REJECT
-DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com,REJECT
-DOMAIN,p3-developer.bytemaimg.com,REJECT
-DOMAIN,webcast-open.douyin.com,REJECT
-DOMAIN,p11-webcast-sign.douyinpic.com,REJECT
-DOMAIN,p3-webcast-sign.douyinpic.com,REJECT
-DOMAIN,log3-applog.fqnovel.com,REJECT
-DOMAIN,log5-applog.fqnovel.com,REJECT
-DOMAIN,mon11-misc-lq.fqnovel.com,REJECT
-DOMAIN,mon11-misc.fqnovel.com,REJECT
-DOMAIN,mon3-misc.fqnovel.com,REJECT
-DOMAIN,rtlog3-applog.fqnovel.com,REJECT
-DOMAIN,rtlog5-applog.fqnovel.com,REJECT
-DOMAIN,effect.snssdk.com,REJECT
 DOMAIN,is-lq.snssdk.com,REJECT
-DOMAIN,security.snssdk.com,REJECT
-DOMAIN,mon.toutiaocloud.com,REJECT
-DOMAIN,abtest3-misc.zijieapi.com,REJECT
-DOMAIN,ads3-normal.zijieapi.com,REJECT
-DOMAIN,ads5-normal.zijieapi.com,REJECT
-DOMAIN,feedback-c.zijieapi.com,REJECT
-DOMAIN,minigame3-normal.zijieapi.com,REJECT
-DOMAIN,minigame5-normal.zijieapi.com,REJECT
-DOMAIN,timon.zijieapi.com,REJECT
-DOMAIN,vas.snssdk.com,REJECT
-DOMAIN,gecko3.zijieapi.com,REJECT
-DOMAIN,gecko5.zijieapi.com,REJECT
-DOMAIN,ma.zijieapi.com,REJECT
-DOMAIN,mssdk.zijieapi.com,REJECT
-DOMAIN,vcs.zijieapi.com,REJECT
+DOMAIN-WILDCARD,mon*-misc-lq.fqnovel.com,REJECT
+DOMAIN-WILDCARD,mon*-misc.fqnovel.com,REJECT
+DOMAIN-WILDCARD,rtlog*-applog-lq.fqnovel.com,REJECT
+# 收窄上游关键词，覆盖 log3 / log5。
+DOMAIN-WILDCARD,log*-applog.fqnovel.com,REJECT
+
+# 补充精确广告主机（原仅作诊断候选）。
+# 交叉参考：https://github.com/rssvcn/qy-Ads-Rule/blob/main/black.txt
+DOMAIN,ad.zijieapi.com,REJECT
+DOMAIN,ads.zijieapi.com,REJECT
+DOMAIN,dig.bdurl.net,REJECT
+DOMAIN,dig.zjurl.cn,REJECT
+DOMAIN,ad.pangle.cn,REJECT
+
+# 红果 / 番茄广告接口；只匹配 ads*-normal。
+DOMAIN-WILDCARD,ads*-normal.zijieapi.com,REJECT
+DOMAIN-WILDCARD,ads*-normal-*.zijieapi.com,REJECT
+DOMAIN-WILDCARD,p*-ad-sign.byteimg.com,REJECT
+DOMAIN-WILDCARD,p*-developer-sign.bytemaimg.com,REJECT
+# 电商推广。
+DOMAIN-WILDCARD,ecom*-normal-lq.ecombdapi.com,REJECT
+DOMAIN-WILDCARD,ec*-core-lq.ecombdapi.com,REJECT
+DOMAIN-WILDCARD,isaas*-normal-lq.ecombdapi.com,REJECT
+
+# 播放前 / 剧集间广告视频。
+DOMAIN-WILDCARD,v*-reading-ad.qznovelvod.com,REJECT
+
+# 其余正片 / 听书 CDN 兜底，必须放在广告视频拦截之后。
+DOMAIN-SUFFIX,qznovelvod.com,DIRECT
+
+# 广告弹窗、小游戏与落地页。
+DOMAIN-SUFFIX,praisewindow.ugsdk.cn,REJECT
+DOMAIN,praisewindow-sinfonlinea.ugsdk.cn,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN-WILDCARD,minigame*-normal.zijieapi.com,REJECT
+DOMAIN-WILDCARD,minigame*-normal-*.zijieapi.com,REJECT
+DOMAIN-SUFFIX,chengzijianzhan.com,REJECT
+
+[Script]
+红果诊断-请求(广告与直播30主机) = type=http-request,pattern=^(?:https://ib\.snssdk\.com/api/ad/preload_ad/v3/(?:\?[^#]*)?|https://is\.snssdk\.com/service/settings/v3/(?:\?[^#]*)?$|(?:https://(?:api3\-normal\.fqnovel\.com|api5\-normal\.fqnovel\.com|api3\-normal\-lq\.fqnovel\.com|api5\-normal\-lq\.fqnovel\.com|api5\-normal\-sinfonlinea\.fqnovel\.com|ad\.zijieapi\.com|ads\.zijieapi\.com|ads3\-normal\.zijieapi\.com|ads5\-normal\.zijieapi\.com|ads3\-normal\-lf\.zijieapi\.com|ads3\-normal\-hl\.zijieapi\.com|ads3\-normal\-lq\.zijieapi\.com|ads5\-normal\-lf\.zijieapi\.com|ads5\-normal\-hl\.zijieapi\.com|ads5\-normal\-lq\.zijieapi\.com|webcast\.amemv\.com|webcast\-open\.amemv\.com|webcast\-open\.douyin\.com|webcast5\-open\-lf\.douyin\.com|search\.amemv\.com|webcast100\-ws\-open\.douyin\.com|webcast100\-ws\-c\.amemv\.com|lf\-webcast\-gr\-sourcecdn\.bytegecko\.com|lf\-webcast\-sourcecdn\-tos\.bytegecko\.com|lf1\-webcastcdn\-tos\.douyinstatic\.com|lf3\-webcastcdn\-tos\.douyinstatic\.com|lf6\-webcastcdn\-tos\.douyinstatic\.com|lf9\-webcastcdn\-tos\.douyinstatic\.com)|wss://(?:webcast100\-ws\-open\.douyin\.com|webcast100\-ws\-c\.amemv\.com))/[^#]*)$,script-path=https://raw.githubusercontent.com/laincat/Rules/main/Surge/Advertising/HongGuo.Diagnostic.js?v=2026.12.03.5,requires-body=false,timeout=2
+红果诊断-响应(API结构) = type=http-response,pattern=^https://(?:is\.snssdk\.com/service/settings/v3/|(?:api3\-normal\.fqnovel\.com|api5\-normal\.fqnovel\.com|api3\-normal\-lq\.fqnovel\.com|api5\-normal\-lq\.fqnovel\.com|api5\-normal\-sinfonlinea\.fqnovel\.com)/(?:novel/player/(?:video_detail|multi_video_detail(?:/dynamic_data)?)/v1/|reading/playlet/shortbuy_api/get_aigc_to_live_card/v1/)|(?:ad\.zijieapi\.com|ads\.zijieapi\.com|ads3\-normal\.zijieapi\.com|ads5\-normal\.zijieapi\.com|ads3\-normal\-lf\.zijieapi\.com|ads3\-normal\-hl\.zijieapi\.com|ads3\-normal\-lq\.zijieapi\.com|ads5\-normal\-lf\.zijieapi\.com|ads5\-normal\-hl\.zijieapi\.com|ads5\-normal\-lq\.zijieapi\.com|api3\-normal\.fqnovel\.com|api5\-normal\.fqnovel\.com|api3\-normal\-lq\.fqnovel\.com|api5\-normal\-lq\.fqnovel\.com|api5\-normal\-sinfonlinea\.fqnovel\.com)/(?:openapi/ad/v1/live_cmm/|api/ad/(?:v1(?:/(?:recall_ads/banner|byte_union/recall_ads|inspire_send|dislike|report(?:/feedback)?|inspire|banner|aggregate|live_cmm|patch|inspire_preload))?/?|splash/(?:novelapp|stock/realtime)/v15/|union/sdk/get_ads/)|api/incentive/marketing/done|reading/(?:reader/bonus/ad_reward|commerceapi/ad/(?:delivery_plan|patch_plan))/v[0-9]+/)|(?:webcast\.amemv\.com|webcast\-open\.amemv\.com|webcast\-open\.douyin\.com|webcast5\-open\-lf\.douyin\.com)/(?:webcast/)?(?:feed|openapi/feed|content_open/feed|room/(?:enter|info|enter_preload|realtime_status_center/info))/|(?:search\.amemv\.com)/aweme/v1/live/search/)(?:\?[^#]*)?$,script-path=https://raw.githubusercontent.com/laincat/Rules/main/Surge/Advertising/HongGuo.Diagnostic.js?v=2026.12.03.5,requires-body=true,max-size=262144,timeout=2
+
+红果诊断-摘要(手动运行) = type=generic,script-path=https://raw.githubusercontent.com/laincat/Rules/main/Surge/Advertising/HongGuo.Diagnostic.Report.js?v=2026.12.03.5,timeout=2
+
 [MITM]
-# v1.6.2：MITM 名单删掉 *.fqnovelvod.com 与 *.ixigua.com——v1.6.1 已删 /video/ 路径规则，不再需要解密视频域名；且 MITM 视频 CDN 会触发证书绑定失败，导致漫剧视频请求失败、App 疯狂重试
-# 其余广告路径规则（/api/ad/、motor、byteimg 素材等）仍需 MITM 对应域名，不受影响
-hostname = %APPEND% *.pangolin-sdk-toutiao.com, *.pstatp.com, *.pglstatp-toutiao.com, *.snssdk.com, *.byteimg.com, gurd.snssdk.com
+hostname = %APPEND% ib.snssdk.com, is.snssdk.com, api3-normal.fqnovel.com, api5-normal.fqnovel.com, api3-normal-lq.fqnovel.com, api5-normal-lq.fqnovel.com, api5-normal-sinfonlinea.fqnovel.com, ad.zijieapi.com, ads.zijieapi.com, ads3-normal.zijieapi.com, ads5-normal.zijieapi.com, ads3-normal-lf.zijieapi.com, ads3-normal-hl.zijieapi.com, ads3-normal-lq.zijieapi.com, ads5-normal-lf.zijieapi.com, ads5-normal-hl.zijieapi.com, ads5-normal-lq.zijieapi.com, webcast.amemv.com, webcast-open.amemv.com, webcast-open.douyin.com, webcast5-open-lf.douyin.com, search.amemv.com, webcast100-ws-open.douyin.com, webcast100-ws-c.amemv.com, lf-webcast-gr-sourcecdn.bytegecko.com, lf-webcast-sourcecdn-tos.bytegecko.com, lf1-webcastcdn-tos.douyinstatic.com, lf3-webcastcdn-tos.douyinstatic.com, lf6-webcastcdn-tos.douyinstatic.com, lf9-webcastcdn-tos.douyinstatic.com
