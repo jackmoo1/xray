@@ -417,7 +417,6 @@ domain_set:
   - flurry.com
   - fp-it.fengkongcloud.com
   - frontend-perf-service.e.kuaishou.com
-  - frontier100-toutiao-lf.fqnovel.com
   - fxgate.baidu.com
   - g.cn.miaozhen.com
   - g.dtv.cn.miaozhen.com
@@ -683,7 +682,6 @@ domain_set:
   - p2pupgrade.gamedl.qq.com
   - p3-developer.bytemaimg.com
   - p3-lm.adkwai.com
-  - p3-tt.byteimg.com
   - p3-webcast-sign.douyinpic.com
   - p66-ad.adkwai.com
   - pagead2.googleadservices.com
@@ -1009,13 +1007,9 @@ domain_suffix_set:
   - badges.instagram.com
   - bdgp.cc
   - bdurl.net
-  - bytegecko.com,DIRECT
   - comfylink.com
   - data.hicloud.com
   - dig.bdurl.net
-  - dns.alidns.com
-  - doh.pub
-  - fqnovelvod.com
   - graph.instagram.com
   - graph-fallback.instagram.com
   - gtm.instagramautomation.com
