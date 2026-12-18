@@ -1,0 +1,82 @@
+#!name = 红果短剧・红果漫剧去广告
+#!desc = 拦截穿山甲广告、播放前贴片、开屏、埋点上报与部分电商推广；保留正片、漫画图片、登录与评论。改写自 bluee1111/egern-hongguo-adblock 与 k6nfmm7dbr-commits/hongguo-lite，纯域名规则，无需 MITM。
+#!author = Laincat（Surge 整理）
+#!homepage = https://github.com/laincat/Rules
+#!category = Laincat
+
+# 主要来源：
+# https://github.com/bluee1111/egern-hongguo-adblock/blob/main/hongguo-adblock.yaml（MIT）
+# https://github.com/k6nfmm7dbr-commits/hongguo-lite（MIT）
+# 交叉参考（未整份导入）：
+# https://github.com/QingRex/LoonKissSurge/blob/main/Surge/番茄小说去广告.sgmodule
+# https://github.com/doovvip/sublink-worker2/blob/main/surge-modules/HongGuo-Surge-Native.sgmodule
+# https://github.com/zqzess/rule_for_quantumultX/blob/master/Surge/Module/FanQieNovel.sgmodule
+# https://github.com/gitlawyercan/fanqienovel-adguardhome-rules/blob/main/fanqienovel.txt
+# 核对日期：2026-10-28；来源取舍详见 ../Readme.md「红果模块与来源核对」。
+#
+# 可单独使用；与 Advertising.sgmodule 同用时，将本模块列在其后。
+# Advertising 的 pre-matching 优先于本模块 DIRECT，仅调整顺序不能覆盖它。
+# 规则可能影响共用域名的其他应用，也可能影响广告奖励或解锁。
+# 启用后检查播放、切集、封面、登录和评论；异常时停用并查看请求记录。
+
+[Rule]
+
+# 穿山甲广告请求与素材。
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+# 将上游 pangolin 关键词收窄到 DSP 域名。
+DOMAIN-SUFFIX,pangolin-dsp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-dsp-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pangle.io,REJECT
+DOMAIN-WILDCARD,api-access.pangolin-sdk-toutiao*.com,REJECT
+DOMAIN-WILDCARD,log-api.pangolin-sdk-toutiao*.com,REJECT
+
+# 埋点 / 上报；如影响功能可注释本组。
+DOMAIN,mon.toutiaocloud.net,REJECT
+DOMAIN,mon.toutiaocloud.com,REJECT
+DOMAIN,i.snssdk.com,REJECT
+DOMAIN,i-lq.snssdk.com,REJECT
+DOMAIN,is.snssdk.com,REJECT
+DOMAIN,is-lq.snssdk.com,REJECT
+DOMAIN-WILDCARD,mon*-misc-lq.fqnovel.com,REJECT
+DOMAIN-WILDCARD,mon*-misc.fqnovel.com,REJECT
+DOMAIN-WILDCARD,rtlog*-applog-lq.fqnovel.com,REJECT
+# 收窄上游关键词，覆盖 log3 / log5。
+DOMAIN-WILDCARD,log*-applog.fqnovel.com,REJECT
+
+# 补充精确广告主机（原仅作诊断候选）。
+# 交叉参考：https://github.com/rssvcn/qy-Ads-Rule/blob/main/black.txt
+DOMAIN,ad.zijieapi.com,REJECT
+DOMAIN,ads.zijieapi.com,REJECT
+# wukris1106/egern-hongguo-adblock：两个 TTNet HTTPDNS 入口及穿山甲广告主机。
+# HTTPDNS 拦截也作用于共用入口的其他 App，iOS 是否回退系统 DNS 需实测。
+DOMAIN,dig.bdurl.net,REJECT
+DOMAIN,dig.zjurl.cn,REJECT
+DOMAIN,ad.pangle.cn,REJECT
+
+# 红果 / 番茄广告接口；只匹配 ads*-normal。
+DOMAIN-WILDCARD,ads*-normal.zijieapi.com,REJECT
+DOMAIN-WILDCARD,ads*-normal-*.zijieapi.com,REJECT
+DOMAIN-WILDCARD,p*-ad-sign.byteimg.com,REJECT
+DOMAIN-WILDCARD,p*-developer-sign.bytemaimg.com,REJECT
+# 电商推广。
+DOMAIN-WILDCARD,ecom*-normal-lq.ecombdapi.com,REJECT
+DOMAIN-WILDCARD,ec*-core-lq.ecombdapi.com,REJECT
+DOMAIN-WILDCARD,isaas*-normal-lq.ecombdapi.com,REJECT
+
+# 播放前 / 剧集间广告视频。
+DOMAIN-WILDCARD,v*-reading-ad.qznovelvod.com,REJECT
+
+# 其余正片 / 听书 CDN 兜底，必须放在广告视频拦截之后。
+DOMAIN-SUFFIX,qznovelvod.com,DIRECT
+
+# 广告弹窗、小游戏与落地页。
+DOMAIN-SUFFIX,praisewindow.ugsdk.cn,REJECT
+DOMAIN,praisewindow-sinfonlinea.ugsdk.cn,REJECT
+DOMAIN,zlink.ugsdk.cn,REJECT
+DOMAIN-WILDCARD,minigame*-normal.zijieapi.com,REJECT
+DOMAIN-WILDCARD,minigame*-normal-*.zijieapi.com,REJECT
+DOMAIN-SUFFIX,chengzijianzhan.com,REJECT
