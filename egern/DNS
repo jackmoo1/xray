@@ -173,7 +173,6 @@ dwz.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 百度�
 *.toutiaocloud.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 头条云
 *.toutiaopage.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条 建站
 *.wukong.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 悟空
-*.zijieapi.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 字节跳动 API
 *.zijieimg.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 字节跳动 图片服务
 *.zjbyte.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条 网页版
 *.zjcdn.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 字节跳动 CDN
