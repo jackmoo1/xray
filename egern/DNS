@@ -129,7 +129,6 @@ dwz.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 百度�
 *.feiliao.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 飞聊官网
 *.huoshan.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 火山网
 *.huoshanzhibo.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 火山直播
-*.iesdouyin.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 抖音 CDN
 *.ixigua.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 西瓜视频
 *.pstatp.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 抖音 静态资源
 *.snssdk.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条
