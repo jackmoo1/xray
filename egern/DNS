@@ -49,7 +49,6 @@ dot.pub = 1.12.12.12, 120.53.53.53
 *.china.alibaba.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // Alibaba 中国
 *.1688.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 1688
 *.tbcache.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 淘宝 缓存
-*.alicdn.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 阿里 CDN
 *.alikunlun.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 阿里昆仑
 *.aliapp.org = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 上云平台
 *.alibabausercontent.com = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 阿里用户上传资料
@@ -127,7 +126,6 @@ dwz.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 百度�
 *.huoshanzhibo.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 火山直播
 *.ixigua.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 西瓜视频
 *.pstatp.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 抖音 静态资源
-*.snssdk.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条
 *.toutiao13.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条
 *.toutiaocloud.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 头条云
 *.toutiaocloud.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 头条云
@@ -137,7 +135,6 @@ dwz.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 百度�
 *.zjbyte.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 今日头条 网页版
 *.zjcdn.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 字节跳动 CDN
 *.volces.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 火山引擎
-*.feishu.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 飞书
 *.feishu.net = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 飞书
 
 # > BiliBili 按 CDN 归属
