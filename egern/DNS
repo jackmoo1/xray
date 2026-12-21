@@ -98,8 +98,6 @@ tb.cn = server:quic://223.5.5.5,https://223.6.6.6/dns-query // 淘宝短网址
 *.gtimg.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯 图片 静态资源
 *.idqqimg.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯 图片 静态资源
 *.cdn-go.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯 静态资源 CDN
-*.smtcdns.com = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯云 智能云解析DNS
-*.smtcdns.net = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯云 智能云解析DNS
 url.cn = server:h3://223.5.5.5/dns-query,https://223.6.6.6/dns-query // 腾讯短网址
 
 # > 百度
