@@ -381,6 +381,8 @@ domain_suffix_set:
   - ai.com
   - ai.dev
   - ai.studio
+  - ai.google.dev
+  - aistudio.google.com
   - aicoin.com
   - aid.org
   - aimei133.com
