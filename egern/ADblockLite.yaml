@@ -997,6 +997,7 @@ domain_suffix_set:
   - 1rtb.com
   - a.market.xiaomi.com
   - activity-ag.awemeughun.com
+  - ad.nbxskeji.com
   - ad.zhuanzhuan.com
   - adintl.cn
   - ads.zijieapi.com
@@ -1007,9 +1008,12 @@ domain_suffix_set:
   - badges.instagram.com
   - bdgp.cc
   - bdurl.net
+  - c.gdt.qq.com
   - comfylink.com
+  - c3.gdt.qq.com
   - data.hicloud.com
   - dig.bdurl.net
+  - fancyapi.com
   - graph.instagram.com
   - graph-fallback.instagram.com
   - gtm.instagramautomation.com
@@ -1027,11 +1031,18 @@ domain_suffix_set:
   - pangle.io
   - pangolin.snssdk.com
   - pangolin-sdk-toutiao.com
+  - pglstatp-toutiao.com
   - praisewindow.ugsdk.cn
   - qrstuvwxyzab.com
+  - report.shunchangzhixing.com
+  - sdk-adx.shanghailingye.cn
+  - sdkg.fancyapi.com
   - sf3-ttcdn-tos.pstatp.com
+  - sf6-fe-tos.pglstatp-toutiao.com
   - sjxydc.com
   - spider-tracker.xiaohongshu.com
+  - static.fancyapi.com
+  - tm.sigmob.cn
   - tnc0-aliec2.zijieapi.com
   - tnc0-alisc1.zijieapi.com
   - tnc3-aliec2.zijieapi.com
@@ -1039,8 +1050,11 @@ domain_suffix_set:
   - toutiaocloud.com
   - toutiaocloud.net
   - tracker.xiaomixiaoai.com
+  - tstatic.66mobi.com
   - ubixioe.com
   - ugsdk.cn
+  - ulog-sdk.ksapisrv.com
+  - union.eff.qq.com
   - v11-reading-ad.qznovelvod.com
   - v13-reading-ad.qznovelvod.com
   - v26-reading-ad.qznovelvod.com
@@ -1050,7 +1064,9 @@ domain_suffix_set:
   - v6-reading-ad.qznovelvod.com
   - v96-reading-ad.qznovelvod.com
   - v9-reading-ad.qznovelvod.com
+  - v.gdt.qq.com
   - vlion.cn
+  - v3mi.gdt.qq.com
   - webcast5-open-hl.douyin.com
   - webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net
   - wmzfylgdsz.com
