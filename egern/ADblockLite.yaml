@@ -28,6 +28,7 @@ domain_set:
   - ad.jia.360.cn
   - ad.life.360.cn
   - ad.maoyan.com
+  - ad.nbxskeji.com
   - ad.partner.gifshow.com
   - ad.player.baidu.com
   - ad.qingting.fm
@@ -313,12 +314,14 @@ domain_set:
   - bsrv.qq.com
   - business-api.tiktok.com
   - c.bidtoolads.com
+  - c.gdt.qq.com
   - c.etoolads.cn
   - c.evidon.com
   - c.gj.qq.com
   - c.kuaiduizuoye.com
   - c.sayhi.360.cn
   - c2.gdt.qq.com
+  - c3.gdt.qq.com
   - canvas-cdn.gdt.qq.com
   - catalog.fjwhcbsh.com
   - cbjs.baidu.com
@@ -720,6 +723,7 @@ domain_set:
   - recmd-cmp.hismarttv.com
   - recommend-drcn.hms.dbankcloud.cn
   - report.dxunion.cn
+  - report.shunchangzhixing.com
   - report.tencentmusic.com
   - report.tv.kohesport.qq.com
   - res.hubcloud.com.cn
@@ -766,6 +770,7 @@ domain_set:
   - sdk.mobads.adwangmai.com
   - sdk.zhangyuyidong.cn
   - sdk-ab-config.qquanquan.com
+  - sdk-adx.shanghailingye.cn
   - sdkapi.cloooud.com
   - sdkapp.uve.weibo.com
   - sdkauth.hpplay.cn
@@ -775,6 +780,7 @@ domain_set:
   - sdkconfig.ad.xiaomi.com
   - sdkconfig.play.aiseet.atianqi.com
   - sdkconfig.video.qq.com
+  - sdkg.fancyapi.com
   - sdklog.zhangyuyidong.cn
   - sdkoptedge.chinanetcenter.com
   - sdkreport.e.qq.com
@@ -793,6 +799,7 @@ domain_set:
   - service.vmos.cn
   - sf16-static.i18n-pglstatp.com
   - sf3-fe-tos.pglstatp-toutiao.com
+  - sf6-fe-tos.pglstatp-toutiao.com
   - shihuo.log.shihuocdn.cn
   - shihuo-new.log.shihuocdn.cn
   - shouji.sogou.com
@@ -812,6 +819,7 @@ domain_set:
   - stat.dongqiudi.com
   - stat.y.qq.com
   - static.ads-twitter.com
+  - static.fancyapi.com
   - statichf.shihuocdn.cn
   - static-s.iqiyi.com
   - statics.woozooo.com
@@ -853,6 +861,7 @@ domain_set:
   - tj.video.qq.com
   - tk.anythinktech.com
   - tk.statisticslinks.com
+  - tm.sigmob.cn
   - tmead.y.qq.com
   - tmeadcomm.y.qq.com
   - tmfmazu.m.qq.com
@@ -889,6 +898,7 @@ domain_set:
   - tracking.rus.miui.com
   - tracking-adnet.vivo.com.cn
   - tr-asia.adsmoloco.com
+  - tstatic.66mobi.com
   - tuiguang.meitu.com
   - tvapp.hpplay.cn
   - tvuser-ch.cedock.com
@@ -907,11 +917,13 @@ domain_set:
   - ulogs.umeng.com
   - ulogs.umengcloud.com
   - ulog-sdk.gifshow.com
+  - ulog-sdk.ksapisrv.com
   - umengacs.m.taobao.com
   - umengjmacs.m.taobao.com
   - umini.shujupie.com
   - union.baidu.cn
   - union.baidu.com
+  - union.eff.qq.com
   - union-mlog.bigda.com
   - union-record.oss-cn-zhangjiakou.aliyuncs.com
   - unityads.unity3d.com
@@ -927,11 +939,13 @@ domain_set:
   - v.110route.cn
   - v.adintl.cn
   - v.adx.hubcloud.com.cn
+  - v.gdt.qq.com
   - v2.gdt.qq.com
   - v2.reachmax.cn
   - v2-api-channel-launcher.hismarttv.com
   - v2mi.gdt.qq.com
   - v3.gdt.qq.com
+  - v3mi.gdt.qq.com
   - vd6.l.qq.com
   - vi.l.qq.com
   - video.dispatch.tc.qq.com
