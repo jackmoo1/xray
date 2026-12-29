@@ -219,6 +219,7 @@ domain_set:
   - analysis.chatglm.cn
   - analysis.yozocloud.cn
   - analytics.adjust.cn
+  - analytics.map.qq.com
   - analytics.oceanengine.com
   - analytics.pinterest.com
   - analytics.pointdrive.linkedin.com
@@ -289,6 +290,7 @@ domain_set:
   - bdapi-ads.realmemobile.com
   - bdapi-in-ads.realmemobile.com
   - bdcdncnc.inter.71edge.com
+  - bdlog.tanx.com
   - beacon.qq.com
   - beacon-api.aliyuncs.com
   - beaconcdn.qq.com
@@ -409,6 +411,7 @@ domain_set:
   - events.redditmedia.com
   - events-drcn.op.dbankcloud.cn
   - eventv1.leidong.rayenergytech.com
+  - ex.m.jd.com
   - fclog.baidu.com
   - feed-image.baidu.com
   - file.daihuo.qq.com
@@ -794,6 +797,7 @@ domain_set:
   - shihuo.log.shihuocdn.cn
   - shihuo-new.log.shihuocdn.cn
   - shouji.sogou.com
+  - sh.jd.com
   - sigmob.com
   - skdisplay.jd.com
   - sl.hpplay.cn
@@ -1022,7 +1026,6 @@ domain_suffix_set:
   - jr.jd.com
   - l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
   - lng.xiaohongshu.com
-  - mon.zijieapi.com
   - msync-im1-vip6-std.easemob.com
   - ndcpp.com
   - ossnt-errlog.umeng.com
