@@ -113,7 +113,7 @@ domain_suffix_set:
   - googletagmanager.com
   - googletagservices.com
   - googletraveladservices.com
-  - www.gstatic.com
+  #- www.gstatic.com
   - gtm.oasisfeng.com
   - gzbmw.com
   - hrbbcf.com
@@ -127,7 +127,7 @@ domain_suffix_set:
   - ieeewifi.com
   - ifoxfactory.com
   - image.maimn.com
-  - imasdk.googleapis.com
+  #- imasdk.googleapis.com
   - img.bfzypic.com
   - img.ffzypic.com
   - img.kuaikanzy.net
