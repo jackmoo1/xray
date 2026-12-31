@@ -303,6 +303,7 @@ domain_set:
   - bingads.microsoft.com
   - biz.weibo.com
   - bj.ad.track.66mobi.com
+  - bjuser.jpush.cn
   - bj-td-menta-01-callback.advlion.com
   - bj-td-menta-1-callback.advlion.com
   - books-analytics-events.apple.com
@@ -335,6 +336,8 @@ domain_set:
   - cdn-ads.oss-cn-shanghai.aliyuncs.com
   - cdn-f.adsmoloco.com
   - cdn-plugin-sync-upgrade-juui.hismarttv.com
+  - ce3e75d5-ipv6.jpush.cn
+  - ce3e75d5.jpush.cn
   - cfg.imtt.qq.com
   - chat1.jd.com
   - chiq-cloud.com
@@ -360,6 +363,7 @@ domain_set:
   - conf.hpplay.cn
   - config.chsmarttv.com
   - config.inmobi.com
+  - config.jpush.cn
   - config.unityads.unity3d.com
   - cpc-service-square.aiclk.com
   - cpro.baidustatic.com
@@ -491,6 +495,7 @@ domain_set:
   - ifacelog.iqiyi.com
   - ifs.tanx.com
   - ii.gdt.qq.com
+  - im64.jpush.cn
   - image.hpplay.cn
   - images.outbrainimg.com
   - imdns.hpplay.cn
@@ -514,7 +519,6 @@ domain_set:
   - iyfbodn.com
   - janapi.jd.com
   - jp.ad.gameley.com
-  - jpush.cn
   - jpush.html5.qq.com
   - jpush.io
   - jswebcollects.kugou.com
@@ -743,6 +747,7 @@ domain_set:
   - rtlog3-applog.fqnovel.com
   - rtlog5-applog.fqnovel.com
   - s.amazon-adsystem.com
+  - s.jpush.cn
   - s1.cdn-sg.advlion.com
   - s8t.teads.tv
   - saad.ms.zhangyue.net
@@ -798,6 +803,7 @@ domain_set:
   - shouji.sogou.com
   - sh.jd.com
   - sigmob.com
+  - sis-ipv6.jpush.cn
   - skdisplay.jd.com
   - sl.hpplay.cn
   - slb-p2p.vcloud.ks-live.com
@@ -808,6 +814,8 @@ domain_set:
   - sngmta.qq.com
   - snowflake.qq.com
   - ssapi.anythinktech.com
+  - ssp-sdk-api.jiguang.cn
+  - ssp-sdk-status.jiguang.cn
   - ssp.cloooud.com
   - staging-notify.sec.miui.com
   - stat.dongqiudi.com
@@ -816,6 +824,8 @@ domain_set:
   - statichf.shihuocdn.cn
   - static-s.iqiyi.com
   - statics.woozooo.com
+  - stats-ipv6.jpush.cn
+  - stats.jpush.cn
   - stats.wp.com
   - statsigapi.net
   - stg-data.ads.heytapmobi.com
@@ -887,6 +897,7 @@ domain_set:
   - tracker.gitee.com
   - tracker-prd.aldi.com.cn
   - tracking.miui.com
+  - tsis.jpush.cn
   - tracking.rus.miui.com
   - tracking-adnet.vivo.com.cn
   - tr-asia.adsmoloco.com
@@ -923,6 +934,7 @@ domain_set:
   - upgrade-update.hismarttv.com
   - uranus.jd.com
   - us.l.qq.com
+  - user.jpush.cn
   - usr-api.aiclk.com
   - utoken.umeng.com
   - v.110route.cn
