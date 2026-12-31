@@ -1,4 +1,9 @@
 domain_set:
+  - p.twitter.com
+  - scribe.twitter.com
+  - syndication.twitter.com
+  - syndication-o.twitter.com
+  - urls.api.twitter.com
   - dig.zjurl.cn
   - ma.zijieapi.com
   - pitaya.bytedance.com
