@@ -68,7 +68,7 @@ domain_suffix_set:
   - ci.android.com
   - cleansebay.com
   - clickserve.dartsearch.net
-  - clientservices.googleapis.com
+  #- clientservices.googleapis.com
   - cn-visa.com
   - connectivitycheck.gstatic.com
   - crl.pki.goog
@@ -88,7 +88,7 @@ domain_suffix_set:
   - fileball.app
   - filfox.info
   - fjfoxiang.com
-  - fonts.googleapis.com
+  #- fonts.googleapis.com
   - fonts.gstatic.com
   - fox008.com
   - foxconn.com
@@ -175,7 +175,7 @@ domain_suffix_set:
   - recaptcha.net
   - redirector.gvt1.com
   - runfox.com
-  - safebrowsing.googleapis.com
+  #- safebrowsing.googleapis.com
   - safebrowsing-cache.google.com
   - sdk.alibaba.com.ailbaba.me
   - sdxvisa.com
@@ -198,7 +198,7 @@ domain_suffix_set:
   - tools.l.google.com
   - tripodeck.com
   - ts.thefilehosting.com
-  - update.googleapis.com
+  #- update.googleapis.com
   - uuvisa.com
   - v5fox.com
   - vd.l.qq.com
