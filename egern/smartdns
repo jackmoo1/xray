@@ -1,0 +1,134 @@
+bind :53@lo -no-dualstack-selection -no-speed-check
+# bind [::]:53
+dualstack-ip-selection no
+speed-check-mode none
+serve-expired-prefetch-time 0
+prefetch-domain yes
+cache-size 32768
+cache-persist yes
+cache-file /etc/smartdns/cache
+serve-expired yes
+serve-expired-ttl 259200
+serve-expired-reply-ttl 3
+cache-checkpoint-time 86400
+
+server 8.8.8.8
+server 8.8.4.4
+# server 1.1.1.1 -group dnsproxy -exclude-default-group
+# nameserver /netflix.com/dnsproxy
+# 这里我如果使用nameserver，解锁鸡/etc/sniproxy.conf只配置.* *的情况下
+# 有的能够分流成功，但是有的会失败，现在还没弄明白，这里直接使用address了
+
+
+#OpenAI
+address /ai.com/1.1.1.1
+address /chat.com/1.1.1.1
+address /sora.com/1.1.1.1
+address /openai.com/1.1.1.1
+address /chatgpt.com/1.1.1.1
+address /oaistatic.com/1.1.1.1
+address /oaiusercontent.com/1.1.1.1
+address /openaicom.imgix.net/1.1.1.1
+address /o33249.ingest.sentry.io/1.1.1.1
+address /openai.com.cdn.cloudflare.net/1.1.1.1
+address /openaiapi-site.azureedge.net/1.1.1.1
+address /production-openaicom-storage.azureedge.net/1.1.1.1
+address /openaicomproductionae4b.blob.core.windows.net/1.1.1.1
+address /openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net/1.1.1.1
+address /api.statsig.com/1.1.1.1
+address /turn.livekit.cloud/1.1.1.1
+address /chatgpt.livekit.cloud/1.1.1.1
+address /browser-intake-datadoghq.com/1.1.1.1
+address /host.livekit.cloud/1.1.1.1
+address /auth0.openai.com/1.1.1.1
+address /featuregates.org/1.1.1.1
+address /statsig.com/1.1.1.1
+#Gemini
+address /deepmind.com/1.1.1.1
+address /deepmind.google/1.1.1.1
+address /geller-pa.googleapis.com/1.1.1.1
+address /generativelanguage.googleapis.com/1.1.1.1
+address /proactivebackend-pa.googleapis.com/1.1.1.1
+address /ai.google.dev/1.1.1.1
+address /alkalicore-pa.clients6.google.com/1.1.1.1
+address /alkalimakersuite-pa.clients6.google.com/1.1.1.1
+address /webchannel-alkalimakersuite-pa.clients6.google.com/1.1.1.1
+address /generativeai.google/1.1.1.1
+address /makersuite.google.com/1.1.1.1
+address /aistudio.google.com/1.1.1.1
+address /bard.google.com/1.1.1.1
+address /gemini.google/1.1.1.1
+address /gemini.google.com/1.1.1.1
+address /notebooklm.google/1.1.1.1
+address /notebooklm.google.com/1.1.1.1
+address /one.google.com/1.1.1.1
+address /jules.google/1.1.1.1
+address /jules.google.com/1.1.1.1
+address /aisandbox-pa.googleapis.com/1.1.1.1
+address /robinfrontend-pa.googleapis.com/1.1.1.1
+address /signaler-pa.clients6.google.com/1.1.1.1
+address /geminiweb-pa.clients.google.com/1.1.1.1
+address /geminiweb-pa.clients6.google.com/1.1.1.1
+address /googleapis.com/1.1.1.1
+address /gstatic.com/1.1.1.1
+address /googleusercontent.com/1.1.1.1
+
+#Tiktok
+address /byteoversea.com/1.1.1.1
+address /muscdn.com/1.1.1.1
+address /musical.ly/1.1.1.1
+address /tik-tokapi.com/1.1.1.1
+address /tiktok.com/1.1.1.1
+address /tiktokcdn-eu.com/1.1.1.1
+address /tiktokcdn-us.com/1.1.1.1
+address /tiktokcdn.com/1.1.1.1
+address /tiktokd.net/1.1.1.1
+address /tiktokd.org/1.1.1.1
+address /tiktokeu-cdn.com/1.1.1.1
+address /tiktokrow-cdn.com/1.1.1.1
+address /tiktokv.com/1.1.1.1
+address /tiktokv.eu/1.1.1.1
+address /tiktokv.us/1.1.1.1
+address /tiktokw.eu/1.1.1.1
+address /tiktokw.us/1.1.1.1
+address /ttlivecdn.com/1.1.1.1
+address /ttoverseaus.net/1.1.1.1
+address /ttwstatic.com/1.1.1.1
+address /p16-tiktokcdn-com.akamaized.net/1.1.1.1
+address /ibytedtos.com/1.1.1.1
+address /ipstatp.com/1.1.1.1
+address /appsflyersdk.com/1.1.1.1
+address /tiktok-row.net/1.1.1.1
+address /appsflyersdk.com/1.1.1.1
+address /tiktokglobalshopv.com/1.1.1.1
+
+#Netflix
+address /netflix.ca/1.1.1.1
+address /netflixinvestor.com/1.1.1.1
+address /netflixtechblog.com/1.1.1.1
+address /netflix.com.edgesuite.net/1.1.1.1
+address /netflix.com/1.1.1.1
+address /netflix.net/1.1.1.1
+address /nflxext.com/1.1.1.1
+address /nflximg.com/1.1.1.1
+address /nflximg.net/1.1.1.1
+address /nflxso.net/1.1.1.1
+address /nflxvideo.net/1.1.1.1
+address /nflxsearch.net/1.1.1.1
+address /netflixdnstest1.com/1.1.1.1
+address /netflixdnstest2.com/1.1.1.1
+address /netflixdnstest3.com/1.1.1.1
+address /netflixdnstest4.com/1.1.1.1
+address /netflixdnstest5.com/1.1.1.1
+address /netflixdnstest6.com/1.1.1.1
+address /netflixdnstest7.com/1.1.1.1
+address /netflixdnstest8.com/1.1.1.1
+address /netflixdnstest9.com/1.1.1.1
+address /netflixdnstest10.com/1.1.1.1
+
+#Instagram
+#address /cdninstagram.com/1.1.1.1
+#address /instagr.am/1.1.1.1
+#address /instagram.com/1.1.1.1
+
+
