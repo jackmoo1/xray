@@ -20,6 +20,30 @@ DOMAIN, ut.taobao.com, REJECT
 ^https?:\/\/stats\.kwvprfcr\.xyz - reject
 ^https?:\/\/mc\.yandex\.ru - reject
 ^https?:\/\/www\.googletagmanager\.com - reject
+
+# twitter===== 推文图片：自动最高画质 name=orig =====
+# 匹配 pbs.twimg.com/media/XXX?format=jpg&name=small/medium/large/thumb
+# 改写为 name=orig（原图最高画质）
+^https?://pbs\.twimg\.com/media/([^?]+)\?(.*)name=(small|medium|large|thumb|360x360|900x900)(.*)$ https://pbs.twimg.com/media/$1?$2name=orig$4 header
+# 匹配没有name参数的，追加name=orig
+^https?://pbs\.twimg\.com/media/([^?]+)\?format=(jpg|png|webp)$ https://pbs.twimg.com/media/$1?format=$2&name=orig header
+
+# ===== 卡片图片：自动最高画质 =====
+^https?://pbs\.twimg\.com/card_img/([^?]+)\?(.*)name=(small|medium|large|thumb)(.*)$ https://pbs.twimg.com/card_img/$1?$2name=orig$4 header
+
+# ===== 用户头像：自动原图（去掉_normal/_bigger/_mini）=====
+# 匹配 profile_images/XXX/YYY_normal.jpg → profile_images/XXX/YYY.jpg（原图）
+^https?://pbs\.twimg\.com/profile_images/([^/]+)/([^_]+)_(normal|bigger|mini|reasonably_small)\.(jpg|png|webp)$ https://pbs.twimg.com/profile_images/$1/$2.$4 header
+# 带查询参数的头像
+^https?://pbs\.twimg\.com/profile_images/([^/]+)/([^_]+)_(normal|bigger|mini|reasonably_small)\.(jpg|png|webp)\?(.*)$ https://pbs.twimg.com/profile_images/$1/$2.$4?$5 header
+
+# ===== 横幅图片：自动原图 =====
+^https?://pbs\.twimg\.com/profile_banners/([^/]+)/([^?]+)\?(.*)name=(small|medium|large|thumb)(.*)$ https://pbs.twimg.com/profile_banners/$1/$2?$3name=orig$5 header
+
+# ===== 表情图片：最高画质 =====
+^https?://pbs\.twimg\.com/emoji/([^?]+)\?(.*)name=(small|medium|large)(.*)$ https://pbs.twimg.com/emoji/$1?$2name=orig$4 header
+
+
 #毒奶
 ^https?:\/\/www\.novel543\.com\/log\/ad\.html - reject
 ^https?:\/\/stat\.gn01\.top\/js\/script\.js - reject
