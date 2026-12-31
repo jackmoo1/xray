@@ -1108,7 +1108,7 @@ domain_keyword_set:
   - -be-pack-sign.pglstatp-toutiao.com
   - dailygn
   - dy-sourcecdn
-  - gecko
+  #- gecko
   - gromore
   - gr-sourcecdn
   - luckycat.byteimg.com
