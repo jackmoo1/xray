@@ -1,0 +1,19 @@
+    .*gemini\.google\.com$ *
+    .*proactivebackend-pa\.googleapis\.com$ * 
+    # Gemini 追加
+    .*generativelanguage\.googleapis\.com$ *
+    .*alkalimakersuite-pa\.clients6\.google\.com$ *
+    .*deepmind\.google$ *
+    .*deepmind\.com$ *
+    .*aisandbox-pa\.googleapis\.com$ *
+    .*robinfrontend-pa\.googleapis\.com$ *
+    .*signaler-pa\.clients6\.google\.com$ *
+    .*geminiweb-pa\.clients\.google\.com$ *
+    .*geminiweb-pa\.clients6\.google\.com$ *  
+    .*one\.google\.com$ *  
+    .*aistudio\.google\.com$ *
+    .*geller-pa\.googleapis\.com$ *
+    .*ai\.google\.dev$ *
+    .*googleapis\.com$ *
+    .*gstatic\.com$ *
+    .*googleusercontent\.com$ *
