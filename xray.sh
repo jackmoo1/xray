@@ -2678,8 +2678,8 @@ get_cert()
     cp "${nginx_prefix}/conf/nginx.conf.default" "${nginx_prefix}/conf/nginx.conf"
     local temp=()
     [ "${domain_config_list[$1]}" -eq 1 ] && temp=("-d" "${domain_list[$1]}")
-    if ! "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-256 -ak ec-256 --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp && ! "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-256 -ak ec-256 --server letsencrypt --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp; then
-        "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-256 -ak ec-256 --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp --debug || "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-256 -ak ec-256 --server letsencrypt --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp --debug
+    if ! "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-384 -ak ec-384 --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp && ! "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-384 -ak ec-384 --server letsencrypt --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp; then
+        "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-384 -ak ec-384 --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp --debug || "$HOME/.acme.sh/acme.sh" --issue -d "${true_domain_list[$1]}" "${temp[@]}" -w "${nginx_prefix}/html/issue_certs" -k ec-384 -ak ec-384 --server letsencrypt --pre-hook "mv ${nginx_prefix}/conf/nginx.conf ${nginx_prefix}/conf/nginx.conf.bak && cp ${nginx_prefix}/conf/issue_certs.conf ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --post-hook "mv ${nginx_prefix}/conf/nginx.conf.bak ${nginx_prefix}/conf/nginx.conf && systemctl restart nginx && sleep 2s" --ocsp --debug
     fi
     if ! "$HOME/.acme.sh/acme.sh" --installcert -d "${true_domain_list[$1]}" --key-file "${nginx_prefix}/certs/${true_domain_list[$1]}.key" --fullchain-file "${nginx_prefix}/certs/${true_domain_list[$1]}.cer" --reloadcmd "systemctl restart nginx && sleep 2s" --ecc; then
         "$HOME/.acme.sh/acme.sh" --remove --domain "${true_domain_list[$1]}" --ecc
@@ -3619,7 +3619,7 @@ install_update_xray_reality_web()
         [ -e $HOME/.acme.sh/acme.sh ] && $HOME/.acme.sh/acme.sh --uninstall
         rm -rf $HOME/.acme.sh
         curl https://get.acme.sh | sh
-        $HOME/.acme.sh/acme.sh --register-account -ak ec-256 --server zerossl -m "my@example.com"
+        $HOME/.acme.sh/acme.sh --register-account -ak ec-384 --server zerossl -m "my@example.com"
         
     fi
     $HOME/.acme.sh/acme.sh --upgrade --auto-upgrade
@@ -3994,7 +3994,7 @@ reinit_domain()
         red "acme.sh 安装失败！"
         report_bug
     fi
-    "$HOME/.acme.sh/acme.sh" --register-account -ak ec-256 --server zerossl -m "my@example.com"
+    "$HOME/.acme.sh/acme.sh" --register-account -ak ec-384 --server zerossl -m "my@example.com"
     "$HOME/.acme.sh/acme.sh --upgrade --auto-upgrade"
     disable_all_cloudreves
     systemctl stop nginx
