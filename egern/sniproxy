@@ -176,24 +176,6 @@ table {
     .*tik-tokapi\.com$ *
     .*tiktokcdn\.com$ *
     .*tiktokv\.com$ *
-    .*tiktokcdn-eu\.com$ *
-    .*tiktokcdn-us\.com$ *
-    .*tiktokd\.net$ *
-    .*tiktokd\.org$ *
-    .*tiktokeu-cdn\.com$ *
-    .*tiktokrow-cdn\.com$ *
-    .*tiktokv\.eu$ *
-    .*tiktokv\.us$ *
-    .*tiktokw\.eu$ *
-    .*tiktokw\.us$ *
-    .*ttlivecdn\.com$ *
-    .*ttoverseaus\.net$ *
-    .*ttwstatic\.com$ *
-    .*p16-tiktokcdn-com\.akamaized\.net$ *
-    .*appsflyersdk\.com$ *
-    .*tiktok-row\.net$ *
-    .*appsflyersdk\.com$ *
-    .*tiktokglobalshopv\.com$ *
     # OpenAI 追加
     .*chatgpt\.com$ *
     .*oaistatic\.com$ *
