@@ -1,48 +1,164 @@
 domain_set:
+  - accountscenter.meta.com
+  - ai.developer.meta.com
+  - ai.google
+  - aicode.clients.google.com
+  - alkalicore-pa.clients.google.com
+  - alkalimakersuiteapplets.pa.clients.google.com
+  - alkalimakersuite-pa.clients.google.com
+  - anthropic.com.cdn.cloudflare.net
+  - anthropic-com.ghost.io
+  - antigravity.googleapis.com
+  - antigravity.static.usercontent.goog
+  - antigravity-cli-auto-updater-974169037036.us-central1.run.app
+  - antigravity-pa.googleapis.com
   - antigravity-unleash.goog
+  - api.cloudflare.com
+  - api.github.com
+  - api.msn.com
   - api.snapkit.com
   - api.statsig.com
   - api.waqi.info
   - api-p.videomarket.jp
+  - apple-relay.apple.com
+  - apple-relay.cloudflare.com
+  - apple-relay.mask.apple-dns.net
+  - appsgenaiserver-pa.clients.google.com
+  - appsgenaiserver-pa.googleapis.com
   - aqi.aqicn.org
+  - ar.graph.meta.com
+  - arpeggi-prod-public.s3.us-west-2.amazonaws.com
+  - assets.msn.com
+  - auth.meta.com
+  - aws-language-servers.us-east-1.amazonaws.com
+  - aws-toolkit-language-servers.amazonaws.com
   - bbs.boingboing.net
   - beck-online.beck.de
   - browser-intake-datadoghq.com
+  - browser-intake-us5-datadoghq.com
+  - build.nvidia.com
   - cbsi.live.ott.irdeto.com
   - cbsplaylistserver.aws.syncbak.com
   - cbsservice.aws.syncbak.com
+  - cdn.growthbook.io
   - cdn.js7k.com
+  - cdn.usefathom.com
   - cisco.evergage.com
+  - clawhub.com
+  - client-telemetry.us-east-1.amazonaws.com
+  - cloudaicompanion.googleapis.com
   - clubhouse.pubnubapi.com
   - cocacola.co.jp
+  - codewhisperer.us-east-1.amazonaws.com
+  - cognito-identity.us-east-1.amazonaws.com
+  - copilotprodattachments.blob.core.windows.net
+  - copilot-proxy.githubusercontent.com
+  - copilot-telemetry.githubusercontent.com
+  - copilot-telemetry-service.githubusercontent.com
   - copilot-workspace.githubnext.com
   - courses.snapsolve.com
+  - daily-cloudcode-pa.googleapis.com
+  - daily-cloudcode-pa.sandbox.googleapis.com
   - datarouter.apps.netherrealm.com
   - deutschewelle.h-cdn.com
+  - developer.meta.com
+  - d-id-animations-prod.s3.us-west-2.amazonaws.com
+  - d-id-clips-prod.s3.us-west-2.amazonaws.com
+  - d-id-public-bucket.s3.us-west-2.amazonaws.com
+  - d-id-talks-prod.s3.us-west-2.amazonaws.com
   - dl.begellhouse.com
   - elib.maruzen.co.jp
+  - engagements.appsflyer.com
+  - gateway.bingviz.microsoftapp.net
+  - geminiweb-pa.clients.google.com
+  - graph.facebook.com
+  - http-intake.logs.us5.datadoghq.com
+  - idetoolkits.amazonwebservices.com
+  - idetoolkits-hostedfiles.amazonaws.com
+  - images.higgs.ai
+  - imagine.meta.com
   - imperial.insendi.com
+  - in.appcenter.ms
   - ingest.apple-studies.com
   - lf16-campaign.ttlstatic.com
   - lf16-csp.oecstatic.com
+  - lf16-effectcdn.byteeffecttos-g.com
   - lf16-pkgcdn.pitaya-clientai.com
   - lf16-scmcdn.oecstatic.com
   - lf19-csp.oecstatic.com
   - lf19-pkgcdn.pitaya-clientai.com
   - lf19-scmcdn.oecstatic.com
+  - llama.developer.meta.com
+  - location.microsoft.com
   - mdn.mozillademos.org
+  - meta.graph.meta.com
+  - models.github.ai
+  - musically.app.link
+  - musically-alternate.app.link
+  - notebooklm.googleapis.com
+  - notebooklm-pa.googleapis.com
+  - odc.officeapps.live.com
+  - openai.qualtrics.com
   - openai-api.arkoselabs.com
+  - openaiassets.blob.core.windows.net
   - openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - openaicomproductionae4b.blob.core.windows.net
   - openrouter.ai
+  - origin-tracker.githubusercontent.com
+  - p16-tiktokcdn-com.akamaized.net
+  - p1-tt.byteimg.com
+  - p1-tt-ipv6.byteimg.com
+  - p26-tt.byteimg.com
+  - p3-tt-ipv6.byteimg.com
+  - p9-tt.byteimg.com
   - pchomeonline.com.tw
+  - ppl-ai-file-upload.s3.amazonaws.com
+  - pplx-res.cloudinary.com
   - practivate.adobe
   - practivate.adobe.newoa
   - practivate.adobe.ntp
+  - production-copilot-host.webpubsub.azure.com
+  - production-copilot-host-austriaeast.webpubsub.azure.com
+  - production-copilot-host-centralus.webpubsub.azure.com
+  - production-copilot-host-centralus-02.webpubsub.azure.com
+  - production-copilot-host-eastasia.webpubsub.azure.com
+  - production-copilot-host-westus.webpubsub.azure.com
+  - production-copilot-host-westus3.webpubsub.azure.com
+  - production-openaicom-storage.azureedge.net
+  - q-developer-integration.us-east-1.api.aws
+  - r.bing.com
+  - rh-hk-canvas-files.xiaoyaoyou.com
+  - rh-hk-images.xiaoyaoyou.com
+  - roovza.inapps.appsflyersdk.com
+  - roovza.skadsdk.appsflyersdk.com
+  - roovza-launches.appsflyersdk.com
+  - runway-static-assets.s3.amazonaws.com
+  - sam2.metademolab.com
+  - self.events.data.microsoft.com
+  - servd-anthropic-website.b-cdn.net
+  - services.bingapis.com
+  - static.cloudflareinsights.com
+  - stitch.googleapis.com
+  - storage.googleapis.com
   - straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
+  - sydney.bing.com
+  - testflight.apple.com
+  - token-api.metaswap.codefi.network
   - translomatic.foxfortmobile.com
   - ubisoft.siteintercept.qualtrics.com
+  - us-central1-speechifymobile.cloudfunctions.net
+  - weave.figma.com
+  - webchannel-alkalimakersuite-pa.clients.google.com
   - wrds-www.wharton.upenn.edu
+  - www.bing.com
+  - www.clawhub.com
+  - zftksc.cdn-settings.appsflyersdk.com
+  - zftksc.launches.appsflyersdk.com
 domain_suffix_set:
+  - .com
+  - .hk
+  - .jp
+  - .uk
   - 01.org
   - 0dzn.com
   - 0emm.com
@@ -52,6 +168,7 @@ domain_suffix_set:
   - 10bet.com
   - 10musume.com
   - 10xfotolia.com
+  - 11jav.com
   - 123dapp.com
   - 123dcatch.com
   - 123ddesign.com
@@ -88,8 +205,10 @@ domain_suffix_set:
   - 1dumb.com
   - 1e100.net
   - 1eew.com
+  - 1inch.com
   - 1inch.io
   - 1lib.sk
+  - 1ml.com
   - 1mobile.com
   - 1password.com
   - 1point3acres.com
@@ -107,6 +226,7 @@ domain_suffix_set:
   - 21naturals.com
   - 21pron.com
   - 24hbook.com
+  - 24hjav.com
   - 24smile.org
   - 25u.com
   - 2bit8.com
@@ -124,6 +244,7 @@ domain_suffix_set:
   - 30boxes.com
   - 32red.com
   - 360nexus.com
+  - 365.com
   - 365buymy.com
   - 36rain.com
   - 3arabtv.com
@@ -163,6 +284,7 @@ domain_suffix_set:
   - 4shared.com
   - 500caocao.com
   - 50webs.com
+  - 51jav.org
   - 51lieqi.com
   - 51luoben.com
   - 51tuqiang.com
@@ -293,6 +415,7 @@ domain_suffix_set:
   - acebooik.com
   - acer.com
   - acer-group.com
+  - acestudio.ai
   - acevpn.com
   - acg.mn
   - acgbox.org
@@ -306,6 +429,7 @@ domain_suffix_set:
   - acgnx.se
   - acgvipss.com
   - acgwr.com
+  - acinq.co
   - aclweb.org
   - acmedia365.com
   - acmetoy.com
@@ -319,6 +443,7 @@ domain_suffix_set:
   - adbecrsl.com
   - adbkm.com
   - adblockcdn.com
+  - adc.com
   - adcex.com
   - addthis.com
   - addthiscdn.com
@@ -332,6 +457,7 @@ domain_suffix_set:
   - adobe.com
   - adobe.io
   - adobe.ly
+  - ads.com
   - adsense.com
   - adskcloud.com
   - adtcc.com
@@ -347,11 +473,13 @@ domain_suffix_set:
   - aei.org
   - aenhancers.com
   - aerisapi.com
+  - aerodrome.finance
   - aerogard.com.au
   - aerogardcn.com
   - aex.com
   - af.mil
   - affairs.org
+  - affiliates.com
   - affinity.api.serifservices.com
   - affinity.studio
   - afkv28.com
@@ -366,6 +494,7 @@ domain_suffix_set:
   - agefans.com
   - agemys.org
   - agendaweek.com
+  - agentclientprotocol.com
   - agilebits.com
   - agnesb.fr
   - agrd.io
@@ -378,17 +507,25 @@ domain_suffix_set:
   - ahorsecock.com
   - ahtops.com
   - ahtranny.com
+  - ai.azure.com
+  - ai.cloudflare.com
   - ai.com
   - ai.dev
-  - ai.studio
   - ai.google.dev
-  - aistudio.google.com
+  - ai.meta.com
+  - ai.studio
+  - ai21.com
+  - aicode.googleapis.com
   - aicoin.com
   - aid.org
+  - aida.googleapis.com
+  - aidemos.meta.com
+  - aider.chat
   - aimei133.com
   - aimoon.com
   - aiosearch.com
   - aipa553.com
+  - aiplatform.googleapis.com
   - airasia.com
   - airav.wiki
   - airbnb.com
@@ -407,9 +544,12 @@ domain_suffix_set:
   - airvpn.org
   - air-watch.com
   - airwatchqa.com
+  - aisandbox-pa.googleapis.com
   - ai-sdk.dev
   - aisejushi.com
   - aishegw.com
+  - aistudio.google.com
+  - aiva.ai
   - aiweiwei.com
   - ajsands.com
   - ajsjx.com
@@ -432,6 +572,7 @@ domain_suffix_set:
   - akiba-web.com
   - akile.io
   - akinator.com
+  - akool.com
   - akow.org
   - akstat.io
   - akthelp.com
@@ -441,12 +582,14 @@ domain_suffix_set:
   - albagals.com
   - albastudio.co
   - albeats.com
+  - alchemy.com
   - alexa.com
   - alexlur.org
   - alfera.com.my
   - alfera.in
   - alfera.my
   - alfredapp.com
+  - algolia.net
   - alhayat.com
   - alias.com
   - aliasple.com
@@ -501,11 +644,13 @@ domain_suffix_set:
   - amodoll.com
   - amoiist.com
   - amp.dev
+  - ampcode.com
   - amplifi.com
   - amplifyapp.com
   - amplitude.com
   - ampproject.com
   - ampproject.org
+  - ampworkers.com
   - amuletmc.com
   - amytele.com
   - amzn.asia
@@ -550,6 +695,7 @@ domain_suffix_set:
   - anidom.com
   - anilos.com
   - animezilla.com
+  - ankr.com
   - annamilk.com
   - annatam.com
   - anobii.com
@@ -562,14 +708,21 @@ domain_suffix_set:
   - anpopo.com
   - ansarbank.com
   - ansin.erodayo.com
+  - ant.dev
   - antd.org
   - anthemgame.com
   - anthropic.com
+  - anthropic.com.cn
+  - anthropic.team
+  - antigravity.google
+  - antigravity.google.com
   - antpool.com
+  - antspace.dev
   - anuneko.com
   - anybunny.org
   - anydesk.com
   - anyshemale.com
+  - anythingllm.com
   - ao3.org
   - aobo.com.au
   - aoc.cat
@@ -591,14 +744,17 @@ domain_suffix_set:
   - ap-bangkok.myqcloud.com
   - ap-bangkok.tencentcos.com
   - api.ai
+  - api.microsoftapp.net
   - api.mixpanel.com
   - api.moomoobull.com
   - api.nebula-emby.com
+  - api.nvidia.com
   - api.revenuecat.com
   - api.sprig.com
   - apiary.io
   - apibay.org
   - apigee.com
+  - apis.google.com
   - ap-jakarta.myqcloud.com
   - ap-jakarta.tencentcos.com
   - apkcombo.com
@@ -670,6 +826,7 @@ domain_suffix_set:
   - apple-pay.rs
   - apple-pay.wang
   - applereach.com
+  - apple-relay.fastly-edge.com
   - applestor.com
   - applestore.com
   - appleswift.com
@@ -682,6 +839,7 @@ domain_suffix_set:
   - applfe.com
   - applle.com
   - applw.com
+  - apps.mzstatic.com
   - apps5.oingo.com
   - appsflayer.com
   - appsflyer.com
@@ -703,11 +861,15 @@ domain_suffix_set:
   - ap-tokyo.myqcloud.com
   - ap-tokyo.tencentcos.com
   - apture.com
+  - apy999.com
   - apyle.com
   - arabnek.com
   - arabxn.com
   - aranzadi.es
+  - arbiscan.io
+  - arbitrum.io
   - arcadewank.com
+  - arcads.ai
   - arcgis.com
   - archive.fo
   - archive.is
@@ -735,9 +897,11 @@ domain_suffix_set:
   - armorgames.com
   - armovs.com
   - army.mil
+  - arpeggi.io
   - arphic.com
   - artcam.com
   - artcampro.com
+  - artificialanalysis.ai
   - artixlinux.org
   - artstation.com
   - artstor.org
@@ -761,6 +925,7 @@ domain_suffix_set:
   - asiaone.com
   - asiatgp.com
   - ask.com
+  - ask-chat.ai
   - asknudes.com
   - askstudent.com
   - askubuntu.com
@@ -774,6 +939,7 @@ domain_suffix_set:
   - asredas.com
   - ass4all.com
   - assembla.com
+  - assemblyai.com
   - assesphoto.com
   - assets.nxtrace.org
   - assimp.org
@@ -824,6 +990,7 @@ domain_suffix_set:
   - audacy.com
   - audible.com
   - audionow.com
+  - augmentcode.com
   - auntymaza.com
   - auroraoss.com
   - auth0.com
@@ -844,8 +1011,10 @@ domain_suffix_set:
   - av.movie
   - av6k.com
   - avaaz.org
+  - avalanche.com
   - avast.com
   - avatara.com
+  - avax.network
   - av-baron.com
   - av-channel.com
   - avcnn.com
@@ -971,11 +1140,16 @@ domain_suffix_set:
   - bannednews.org
   - banorte.com
   - baraero.com
+  - bard.google.com
   - barelist.com
   - barfuck.com
   - barrons.com
   - barton.de
   - bartvpn.com
+  - base44.com
+  - basescan.org
+  - battlelog.com
+  - battleye.com
   - baxsound.com
   - baywords.com
   - bazel.build
@@ -1034,6 +1208,7 @@ domain_suffix_set:
   - beats-sale.com
   - beatssales.com
   - beatsua.com
+  - beautiful.ai
   - bebo.com
   - beeg.com
   - beeg.rest
@@ -1077,10 +1252,12 @@ domain_suffix_set:
   - bextbuy.com
   - beyondcore.com
   - bffshd.com
+  - bfl.ai
   - bfnn.org
   - bgicdn.com
   - bgov.com
   - bgr.in
+  - bgstatic.com
   - bgvpn.com
   - bianlei.com
   - bibox.com
@@ -1118,10 +1295,38 @@ domain_suffix_set:
   - bimsource.com
   - bimworld.com
   - binads.com
+  - binance.charity
+  - binance.cloud
+  - binance.co
   - binance.com
+  - binance.info
+  - binance.me
+  - binance.net
   - binance.org
+  - binance.us
+  - binance.vision
+  - binanceapi.com
+  - binancecnt.com
+  - binancefuture.com
+  - binanceru.net
+  - binancezh.be
+  - binancezh.biz
+  - binancezh.cc
+  - binancezh.co
+  - binancezh.com
+  - binancezh.info
+  - binancezh.ink
+  - binancezh.kim
+  - binancezh.link
+  - binancezh.live
+  - binancezh.mobi
+  - binancezh.net
+  - binancezh.pro
+  - binancezh.sh
+  - binancezh.top
   - bing123.com
   - bingads.com
+  - bing-shopping.microsoft-falcon.io
   - bingworld.com
   - bingx.com
   - binoculus.com
@@ -1141,13 +1346,23 @@ domain_suffix_set:
   - bit.no.com
   - bitbaby.com
   - bitballoon.com
+  - bitbank.cc
   - bitbucket.io
   - bitbucket.org
   - bitchute.com
+  - bitcoin.it
   - bitcoin.org
+  - bitcoinity.org
+  - bitcoinmagazine.com
+  - bitcointalk.org
+  - bitcoinvisuals.com
+  - bitderiv.com
   - bitfinex.com
   - bitflyer.com
+  - bitflyer.jp
   - bitget.com
+  - bitgetimg.com
+  - bitgetstatic.com
   - bithumb.com
   - bitinka.com.ar
   - bitly.com
@@ -1155,10 +1370,13 @@ domain_suffix_set:
   - bitmex.com
   - bitnami.com
   - bitnamiapp.com
+  - bitopro.com
   - bitquick.co
+  - bitrue.com
   - bitshare.com
   - bitsnoop.com
   - bitsquare.io
+  - bitstamp.net
   - bitstream.com
   - bittorrent.com
   - bittrex.com
@@ -1171,6 +1389,7 @@ domain_suffix_set:
   - bjs.org
   - bjzc.org
   - bkrtx.com
+  - blackbox.ai
   - blacked.com
   - blacklogic.com
   - blackvpn.com
@@ -1181,12 +1400,15 @@ domain_suffix_set:
   - blinkx.com
   - blinw.com
   - blizzard.com
+  - block.one
   - blockcast.it
   - blockchain.com
+  - blockchair.com
   - blockcn.com
   - blockfrost.io
   - blockless.com
   - blocktempo.com
+  - blofin.com
   - blog.com
   - blog.de
   - blog.descargasgay.com
@@ -1217,12 +1439,19 @@ domain_suffix_set:
   - bmfinn.com
   - bmi.ir
   - bmia.org
+  - bmwweb.solutions
+  - bnappweb.black
+  - bnappzh.co
+  - bnappzh.mobi
+  - bnbchain.org
   - bnbstatic.com
+  - bnbzh.ac
   - bnef.com
   - bnews.co
   - bnn.co
   - bnrmetal.com
   - bntrace.com
+  - boba.network
   - bobvoyeur.com
   - bod.asia
   - bodgirls.com
@@ -1233,6 +1462,7 @@ domain_suffix_set:
   - b-ok.org
   - bokepseks.org
   - bokepvidz.com
+  - bolt.new
   - bonbonme.com
   - bongacams.com
   - boobieblog.com
@@ -1252,6 +1482,7 @@ domain_suffix_set:
   - boomplay.com
   - boomssr.com
   - boomtrain.com
+  - boomy.com
   - booru.org
   - boosty.to
   - booth.pm
@@ -1323,7 +1554,11 @@ domain_suffix_set:
   - browser.kagi.com
   - browser.run
   - brutaltgp.com
+  - bsappapi.cc
   - bsappapi.com
+  - bsc.getblock.io
+  - bscdnweb.com
+  - bscscan.com
   - bsi.ir
   - bsky.app
   - bsky.network
@@ -1337,6 +1572,8 @@ domain_suffix_set:
   - btc.com
   - btc98.com
   - btcbank.bank
+  - btcbox.co.jp
+  - btcc.com
   - btctrade.im
   - btdig.com
   - btdigg.org
@@ -1397,8 +1634,13 @@ domain_suffix_set:
   - byabcde.com
   - byapis.com
   - bybdc6.com
+  - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybitglobal.com
+  - bybit-global.com
   - bycbe.com
   - bycsi.com
   - byd3c3.com
@@ -1408,12 +1650,23 @@ domain_suffix_set:
   - bynet.co.il
   - byrut.org
   - byspotify.com
+  - bytedance.com
+  - bytedance.net
+  - bytedapm.com
   - bytefcdn-oversea.com
+  - bytefcdn-ttpeu.com
+  - bytegecko-i18n.com
   - byteglb.com
   - byteicdn.com
   - byteigtm.com
   - byteintl.com
+  - byteintl.net
+  - byteintlapi.com
+  - byteoversea.com
+  - byteoversea.net
+  - byteplus.com
   - bytetcdn.com
+  - bytetree.com
   - bytick.com
   - bzazi.com
   - c100tibet.org
@@ -1471,9 +1724,13 @@ domain_suffix_set:
   - cao.im
   - capcut.com
   - capcutapi.com
+  - capcutapi.us
+  - capcutstatic.com
   - capcutvod.com
   - capitalg.com
   - capitaliq.com
+  - captions.ai
+  - captions-cdn.xyz
   - carbon.com
   - card.io
   - carekit.org
@@ -1482,6 +1739,7 @@ domain_suffix_set:
   - carrd.co
   - carryzhou.com
   - carstagram.com
+  - cartesia.ai
   - cartoon18.com
   - casatibet.org.mx
   - cash.app
@@ -1504,6 +1762,7 @@ domain_suffix_set:
   - caus.com
   - cavhot.com
   - cbbank.com.mm
+  - cbeci.org
   - cbi.ir
   - cbm.com.mm
   - cbs.com
@@ -1542,6 +1801,7 @@ domain_suffix_set:
   - cdn77.com
   - cdnjs.com
   - cdnlab.live
+  - cdn-luma.com
   - cdnpure.com
   - cdpeu.org
   - cdpusa.org
@@ -1589,6 +1849,9 @@ domain_suffix_set:
   - cgkate.jinvod.com
   - cgst.edu
   - ch9.ms
+  - chainalysis.com
+  - chainbroker.io
+  - challenges.cloudflare.com
   - change.org
   - changeip.name
   - changeip.org
@@ -1603,6 +1866,7 @@ domain_suffix_set:
   - chargenow.com
   - chat.com
   - chatango.com
+  - chatbotclaude.com
   - chatgpt.com
   - chatgpt.livekit.cloud
   - chatgpt.site
@@ -1612,6 +1876,7 @@ domain_suffix_set:
   - chaturbate.com
   - chatwhores.com
   - chatwhores.org
+  - cheap-nike.com
   - checkgfw.com
   - chegg.com
   - cheggcdn.com
@@ -1644,6 +1909,7 @@ domain_suffix_set:
   - chinesegay.org
   - chinesen.de
   - chinesepen.org
+  - chippay.com
   - chips.com
   - chithu.org
   - chla3.com
@@ -1672,8 +1938,8 @@ domain_suffix_set:
   - ciciaicdn.com
   - cienen.com
   - c-ij.com
-  - cilk.com
   - cilixiong.com
+  - cilk.com
   - cinemax.com
   - cinny.in
   - cios.org
@@ -1709,13 +1975,24 @@ domain_suffix_set:
   - clashyun.com
   - clau.de
   - claude.ai
+  - claude.app
   - claude.com
+  - claude.dev
+  - claude.new
+  - claude.site
+  - claudeacademy.com
+  - claudemcpclient.com
+  - claudepages.dev
+  - claudestudio.com
+  - claudeusercontent.com
   - clawhub.ai
   - clearlinux.org
   - clearpool.finance
   - clickserve.cc-dt.com
   - click-url.com
   - client-api.arkoselabs.com
+  - clients6.google.com
+  - cline.bot
   - clip16.com
   - clipcake.com
   - clipdrop.co
@@ -1730,6 +2007,8 @@ domain_suffix_set:
   - cloakpoint.com
   - clock.isc.org
   - clojure.org
+  - cloud.com
+  - cloudcode-pa.googleapis.com
   - cloudcone.com
   - cloudcraze.com
   - cloudflare.com
@@ -1802,17 +2081,25 @@ domain_suffix_set:
   - codeish.co
   - codeish.io
   - codeium.com
+  - codeiumdata.com
   - coderabbit.ai
+  - coderabbit.gallery.vsassets.io
   - codeshare.io
   - codespot.com
+  - cody.dev
   - coedcherry.com
+  - cognition.ai
+  - cognition.com
   - cohere.ai
   - cohere.com
+  - coin.dance
   - coin2co.in
   - coinbase.com
   - coinbene.com
   - coincarp.com
   - coincheck.com
+  - coincheckup.com
+  - coincodex.com
   - coindesk.com
   - coinegg.com
   - coinex.com
@@ -1820,9 +2107,16 @@ domain_suffix_set:
   - coingi.com
   - coinglass.com
   - coinmap.org
+  - coinmarketcap.com
+  - coinmetrics.io
+  - coinone.co.kr
+  - coinonecore.com
+  - coinonecorp.com
+  - coinowo.com
   - coinpedia.org
   - cointiger.com
   - cointobe.com
+  - cointrendz.com
   - coinut.com
   - collabora.com
   - collabora.org
@@ -1832,6 +2126,7 @@ domain_suffix_set:
   - comfy.org
   - comfyci.org
   - comixzilla.com
+  - commandcode.ai
   - comments.app
   - comments.org
   - commentshk.com
@@ -1844,16 +2139,23 @@ domain_suffix_set:
   - comodoca4.com
   - compaq.org
   - compass.is
+  - compound.finance
+  - compound.xyz
   - compress.to
   - computer.org
   - comsoc.org
   - conda.io
   - conscrypt.com
   - conscrypt.org
+  - consensus.app
   - consentpro.com
+  - console.aws.a2z.com
   - consul.io
   - contentful.com
   - contest.com
+  - context7.com
+  - converge.ai
+  - convergeai.com
   - coobay.com
   - cooer.su
   - cookiepro.com
@@ -1867,7 +2169,12 @@ domain_suffix_set:
   - coomer.su
   - coova.com
   - coova.org
+  - copilot.cloud.microsoft
+  - copilot.com
+  - copilot.microsoft.com
+  - copilot-stg.com
   - copro.pw
+  - copy.ai
   - copy20.com
   - copy-manga.com
   - coqnu.com
@@ -1883,6 +2190,7 @@ domain_suffix_set:
   - cosger.myqcloud.com
   - coshk.myqcloud.com
   - cos-moe.com
+  - cosplayjav.pl
   - cossgp.myqcloud.com
   - costco.com
   - cotolia.com
@@ -1897,6 +2205,7 @@ domain_suffix_set:
   - covid19-rx.org
   - cowboom.com
   - coze.com
+  - cp4.cloudflare.com
   - cpan.org
   - cpedge.com
   - cpj.org
@@ -1913,6 +2222,8 @@ domain_suffix_set:
   - crd-net.org
   - creader.com
   - creamasia.com
+  - creatify.ai
+  - crewai.com
   - crisp.chat
   - cristyli.com
   - crixet.com
@@ -1923,9 +2234,17 @@ domain_suffix_set:
   - crr.com
   - crrev.com
   - crucial.com
+  - crunchbase.com
   - cruxpool.com
   - crypto.com
+  - crypto51.app
+  - cryptoart.io
+  - cryptocompare.com
+  - cryptofees.info
   - cryptomus.com
+  - cryptoquant.com
+  - cryptorank.io
+  - cryptoslam.io
   - cs.co
   - cs4hs.com
   - csdparty.com
@@ -1965,7 +2284,9 @@ domain_suffix_set:
   - cursor.sh
   - cursorapi.com
   - cursor-cdn.com
+  - cursorvm.com
   - curve.fi
+  - curve.finance
   - curvefish.com
   - custhelp.com
   - cutt.ly
@@ -2022,6 +2343,7 @@ domain_suffix_set:
   - danilo.to
   - dansmovies.com
   - danwei.org
+  - dapp.review
   - darivoa.com
   - darknaija.com
   - darknun.com
@@ -2055,6 +2377,7 @@ domain_suffix_set:
   - db.tt
   - dba.dk
   - dbgjd.com
+  - dcabtc.com
   - dcard.io
   - dclk
   - dcmilitary.com
@@ -2091,11 +2414,19 @@ domain_suffix_set:
   - deepfreeze.com
   - deepfreeze.com.br
   - deepfreeze.tech
+  - deepgram.com
+  - deepinfra.com
   - deepl.com
   - deepmind.com
+  - deepmind.google
+  - deepwiki.com
+  - deepwiki.org
   - deezer.com
   - default.exp-tas.com
+  - defieye.io
+  - defillama.com
   - definebabe.com
+  - defirate.com
   - degruyter.com
   - deja.com
   - del.com
@@ -2126,6 +2457,7 @@ domain_suffix_set:
   - derpibooru.org
   - desc.se
   - de-sci.org
+  - descript.com
   - designxml.com
   - desihoes.com
   - desipro.de
@@ -2141,10 +2473,13 @@ domain_suffix_set:
   - devilsfilm.com
   - devin.ai
   - devm2m.com
+  - devmachine.ai
   - devopsms.com
   - devpn.com
   - devv.ai
+  - dexscreener.com
   - dexterhorn.com
+  - dextools.io
   - dezyred.com
   - dfas.mil
   - df-bet.com
@@ -2166,11 +2501,13 @@ domain_suffix_set:
   - dickeomas.com
   - dickhardon.com
   - dictate.ms
+  - d-id.com
   - didce.com
   - didilist.com
   - dierectv.com
   - dify.ai
   - digicert.com
+  - digiconomist.net
   - digisfera.com
   - digitalhub.com
   - digitalid.ch
@@ -2181,6 +2518,7 @@ domain_suffix_set:
   - dilber.se
   - dilcdn.com
   - dipity.com
+  - diplomados.com
   - dirctv.com
   - direcpath.com
   - direectv.com
@@ -2294,6 +2632,7 @@ domain_suffix_set:
   - doclercdn.com
   - docs.cfw.lbyczf.com
   - docs.com
+  - docs.lotu.sh
   - docs.new
   - docs.rs
   - dodv.com
@@ -2311,6 +2650,8 @@ domain_suffix_set:
   - dollnight.com
   - dolphiners.com
   - dombosco.com.br
+  - domoai.app
+  - domoai.com
   - domywife.com
   - donga.com
   - donkparty.com
@@ -2348,6 +2689,7 @@ domain_suffix_set:
   - drbl.in
   - drdrefnac.com
   - dreamforce.com
+  - dreamgen.com
   - dreamorder.com
   - dreamworks.com
   - drebyby.com
@@ -2361,6 +2703,7 @@ domain_suffix_set:
   - dropbox.com
   - dropboxapi.com
   - droplr.com
+  - dropsearn.com
   - drunk6.com
   - drunkentop.com
   - dscloud.mobi
@@ -2380,6 +2723,7 @@ domain_suffix_set:
   - dtwang.org
   - duanzhihu.com
   - dubox.com
+  - dubverse.ai
   - duck.ai
   - duck.co
   - duck.com
@@ -2399,6 +2743,7 @@ domain_suffix_set:
   - dukgo.com
   - dumb1.com
   - dumps69.com
+  - duneanalytics.com
   - duoweiweek.com
   - duplicati.com
   - dupola.com
@@ -2419,6 +2764,7 @@ domain_suffix_set:
   - dxk4h.com
   - dxyav.co
   - dydx.exchange
+  - dydx.xyz
   - dyfl1.pw
   - dykycl.com
   - dynacw.com
@@ -2445,18 +2791,22 @@ domain_suffix_set:
   - eamythic.com
   - eanordic.com
   - eaplay.com
+  - earendil.com
   - earlyob.com
   - earlytibet.com
   - earngeek.com
+  - earni.fi
   - earthcam.com
   - earthdell.com
   - earthvpn.com
   - easic.com
+  - easicoin.io
   - easports.com
   - eastbabes.com
   - eastore.com
   - easy.ac
   - easybib.com
+  - easycoin.io
   - easy-jtag.com
   - easylist.to
   - easypic.com
@@ -2471,6 +2821,7 @@ domain_suffix_set:
   - ebsco.com
   - ebtcbank.com
   - ebuyer.com
+  - eca.com
   - e-cba.org
   - echainhost.com
   - echocdn.com
@@ -2483,8 +2834,10 @@ domain_suffix_set:
   - ecscad.com
   - ecstart.com
   - edbi.ir
+  - edge.com
   - edgedatg.com
   - edgekey.net
+  - edgeservices.bing.com
   - edicypages.com
   - editorx.com
   - edninfo.com
@@ -2513,6 +2866,7 @@ domain_suffix_set:
   - ehtracker.org
   - ehwiki.org
   - eic-av.com
+  - eigent.ai
   - einstein.com
   - eisbb.com
   - eiu.com
@@ -2529,7 +2883,10 @@ domain_suffix_set:
   - element.io
   - elevenlabs.com
   - elevenlabs.io
+  - elevenlabsusercontent.com
+  - elevenmusic.io
   - elgoog.im
+  - elicit.com
   - elite.com
   - elitebabes.com
   - el-ladies.com
@@ -2558,6 +2915,7 @@ domain_suffix_set:
   - embs.org
   - emc.com
   - emcs.org
+  - emergent.sh
   - emojipedia.org
   - emory.edu
   - empfil.com
@@ -2596,6 +2954,14 @@ domain_suffix_set:
   - entermap.com
   - entnt.com
   - entrust.com
+  - envato.com
+  - envato-static.com
+  - envatousercontent.com
+  - eos.io
+  - eosflare.io
+  - eospark.com
+  - eostracker.io
+  - eotarchive.org
   - epac.to
   - epicreads.com
   - epigeum.com
@@ -2674,11 +3040,17 @@ domain_suffix_set:
   - etaa.org.au
   - etadult.com
   - etherdelta.com
+  - ethereum.cn
   - ethereum.foundation
   - ethereum.org
+  - ethereum.stackexchange.com
+  - ethereum-magicians.org
   - ethermine.org
+  - ethernodes.org
   - etherscan.com
   - etherscan.io
+  - ethfans.org
+  - ethgasstation.info
   - etizer.org
   - etokki.com
   - etowns.org
@@ -2710,6 +3082,7 @@ domain_suffix_set:
   - evozi.com
   - eweekly.com
   - eworld.com
+  - exa.ai
   - excedo.com
   - excitebots.com
   - exhentai.org
@@ -2830,6 +3203,8 @@ domain_suffix_set:
   - fackebook.com
   - facnbook.com
   - facrbook.com
+  - factory.ai
+  - factory.com
   - factpedia.org
   - factwire.org
   - facvebook.com
@@ -2848,7 +3223,11 @@ domain_suffix_set:
   - fakeorfoto.com
   - faketaxi.com
   - fakings.com
+  - fal.ai
+  - fal.run
+  - -falcon.io
   - fallenark.com
+  - falrun.com
   - falsefire.com
   - falunart.org
   - falunau.org
@@ -2928,6 +3307,7 @@ domain_suffix_set:
   - fastssh.com
   - faststone.org
   - fatbtc.com
+  - fathom.ai
   - fau11.com
   - favebook.com
   - favstar.fm
@@ -2948,6 +3328,7 @@ domain_suffix_set:
   - fbidb.io
   - fbinc.com
   - fbinfer.com
+  - fbjav.com
   - fblitho.com
   - fbredex.com
   - fbreg.com
@@ -2978,6 +3359,7 @@ domain_suffix_set:
   - feacbooke.com
   - feacebook.com
   - featurecam.com
+  - featuregates.org
   - fecbbok.com
   - fecbooc.com
   - fecbook.com
@@ -3026,6 +3408,7 @@ domain_suffix_set:
   - figma.com
   - figprayer.com
   - file.com
+  - filecoin.io
   - fileflyer.com
   - fileforum.com
   - files2me.com
@@ -3043,16 +3426,25 @@ domain_suffix_set:
   - findmyipad.com
   - findsav.com
   - finehub.com
+  - finish.com
+  - finishinfo.com
+  - finishwin.be
   - fiotolia.com
   - firebase.com
   - firebase.io
+  - firebaseinstallations.googleapis.com
   - firebaseio.com
   - firech.at
+  - firecrawl.dev
+  - fireflies.ai
+  - firefly.adobe.com
+  - firefly.adobe.io
   - firefox.com
   - fireside.fm
   - firestone.com
   - firetweet.io
   - firewire.cl
+  - fireworks.ai
   - first-ns.de
   - firstpost.com
   - firstrade.com
@@ -3062,6 +3454,7 @@ domain_suffix_set:
   - five-d.com
   - fizzik.com
   - flaru.com
+  - flashbots.net
   - flathub.org
   - flatmates.com.au
   - flatpak.org
@@ -3087,10 +3480,16 @@ domain_suffix_set:
   - fljmh1.com
   - flnet.org
   - floorp.app
+  - flora.ai
+  - florafauna.ai
+  - flova.ai
   - flow.dev
+  - flow.google
+  - flow.google.com
   - flow.org
   - flowfront.com
   - flowgpt.com
+  - flowmusic.app
   - flowtype.org
   - fluffychat.im
   - fluidfxapp.com
@@ -3232,6 +3631,7 @@ domain_suffix_set:
   - freegpt.es
   - freegpt.tech
   - freehulu.com
+  - freejavbt.com
   - freelotto.com
   - freeman2.com
   - freemoren.com
@@ -3390,6 +3790,8 @@ domain_suffix_set:
   - gameroom.com
   - gamerotic.com
   - gamesstack.com
+  - gamestack.com
+  - gamma.app
   - gamousa.com
   - ganges.com
   - ganjing.com
@@ -3404,6 +3806,7 @@ domain_suffix_set:
   - garena.vn
   - garenanow.com
   - gartlive.com
+  - gate.ac
   - gate.com
   - gate.io
   - gatecoin.com
@@ -3412,6 +3815,7 @@ domain_suffix_set:
   - gateio.live
   - gateio.services
   - gateway.dev
+  - gateway.icloud.com
   - gateway.pinata.cloud
   - gather.com
   - gay.bingo
@@ -3456,14 +3860,22 @@ domain_suffix_set:
   - gekikame.com
   - gelbooru.com
   - gelbooru.wjcodes.com
+  - geller-pa.googleapis.com
   - gemfury.com
   - gemini.com
+  - gemini.google
+  - gemini.google.com
+  - gemini.gstatic.com
+  - gemma.ai
   - gen.lib.rus.ec
   - gencraft.com
   - generated.photos
+  - generativeai.google
+  - generativelanguage.googleapis.com
   - gengba-av.mom
   - genius.com
   - genshinh.com
+  - genspark.ai
   - gentoo.org
   - geocities.com
   - geogebra.org
@@ -3472,6 +3884,7 @@ domain_suffix_set:
   - geotrust.com
   - geph.io
   - ger.file.myqcloud.com
+  - gestalt.stream
   - get.app
   - get.dappcdn.com
   - get.dev
@@ -3505,9 +3918,11 @@ domain_suffix_set:
   - getwsone.com
   - getzola.org
   - gfacecbook.com
+  - gfarchive.com
   - gfashion.com
   - gfbv.de
   - gfjizz.com
+  - gfleaks.com
   - gfotolia.com
   - gfpics.com
   - gfrevenge.com
@@ -3522,6 +3937,7 @@ domain_suffix_set:
   - gfwlist.start
   - gfycat.com
   - ggdiao.com
+  - ggjav.com
   - ggpds.com
   - ggpht.com
   - ggsel.com
@@ -3561,6 +3977,7 @@ domain_suffix_set:
   - github.io
   - githubapp.com
   - githubassets.com
+  - githubcopilot.com
   - githubusercontent.com
   - gitlab.com
   - gitlab.io
@@ -3568,9 +3985,11 @@ domain_suffix_set:
   - gitmemory.com
   - git-scm.com
   - gitstar.com
+  - -give.com
   - gjczz.com
   - glam0ur.com
   - glarity.app
+  - glassnode.com
   - gle.com
   - gleline.com
   - globaledu.org
@@ -3641,6 +4060,7 @@ domain_suffix_set:
   - googel.com
   - googil.com
   - googl.com
+  - google.ai
   - googleapis.com
   - gopayments.com
   - gopetition.com
@@ -3663,12 +4083,15 @@ domain_suffix_set:
   - govforce.com
   - g-queen.com
   - grabpussy.com
+  - gradio.app
   - grafolio.com
   - graias.com
   - grammaly.com
+  - grammarly.com
   - grandtrial.org
   - graneodin.com.mx
   - grangorz.org
+  - granola.ai
   - granulate.io
   - graph.org
   - grapheneos.app
@@ -3684,6 +4107,7 @@ domain_suffix_set:
   - gr-assets.com
   - gravatar.com
   - grazie.ai
+  - grazie.aws.intellij.net
   - greasyfork.org
   - greatfire.org
   - greatgame.asia
@@ -3695,7 +4119,10 @@ domain_suffix_set:
   - gridaware.app
   - grindr.com
   - grok.com
+  - grok.x.com
+  - grokbot.com
   - grokipedia.com
+  - grokusercontent.com
   - grooby.com
   - groq.com
   - groupfun.com
@@ -3727,6 +4154,7 @@ domain_suffix_set:
   - guishan.org
   - gumroad.com
   - guo.media
+  - guzzoni.apple.com
   - gv.com
   - gvlib.com
   - gvt0.com
@@ -3781,6 +4209,7 @@ domain_suffix_set:
   - haproxy.org
   - hardx.com
   - harica.gr
+  - hark.com
   - harperapps.com
   - harunyahya.com
   - hashflow.com
@@ -3796,6 +4225,7 @@ domain_suffix_set:
   - hayday.com
   - haydaygame.com
   - hbabit.com
+  - hbfile.net
   - hbg.com
   - hbo.com
   - hboaccess.com
@@ -3838,6 +4268,10 @@ domain_suffix_set:
   - hebiphone.com
   - hec.su
   - hechaji.com
+  - hecochain.com
+  - heco-scan.com
+  - hecoview.com
+  - hedra.com
   - hegre.com
   - hegre-art.com
   - heiliao.com
@@ -3875,10 +4309,14 @@ domain_suffix_set:
   - hey.boo
   - heydoga.com
   - heydouga.com
+  - heygen.ai
+  - heygen.com
+  - hey-momo.com
   - heyuedi.com
   - heywire.com
   - heyzo.com
   - hf.co
+  - hf.space
   - hf-iphone.com
   - h-flash.com
   - hg.cool
@@ -3901,6 +4339,7 @@ domain_suffix_set:
   - hidive.com
   - hifuli.com
   - higfw.com
+  - higgsfield.ai
   - hightail.com
   - hihiforum.com
   - hihigv.com
@@ -3919,7 +4358,6 @@ domain_suffix_set:
   - hive.blog
   - hiwifi.com
   - hjf5e.com
-  - .hk
   - hk.file.myqcloud.com
   - hk.weibo.com
   - hkacg.com
@@ -3997,6 +4435,7 @@ domain_suffix_set:
   - horizon.org
   - hornybutt.com
   - hornygamer.com
+  - hornyjav.com
   - hornytrip.com
   - horsecock.guru
   - horsemecum.com
@@ -4023,6 +4462,7 @@ domain_suffix_set:
   - hotvpn.com
   - hotzxgirl.com
   - hougaige.com
+  - house.com
   - housing.com
   - housingcdn.com
   - howtoforge.com
@@ -4061,6 +4501,7 @@ domain_suffix_set:
   - hp-infolab.com
   - hpinkjet.com
   - hp-invent.com
+  - hpjav.com
   - hpkeyboard.com
   - hplaptop.com
   - hplfmedia.com
@@ -4119,6 +4560,7 @@ domain_suffix_set:
   - h-top.supertop-100.com
   - https443.org
   - htwhbook.com
+  - htx.co.nz
   - htx.com
   - htyj-bj.com
   - htznr.li
@@ -4194,7 +4636,9 @@ domain_suffix_set:
   - hxwk.org
   - hxwq.org
   - hyper.is
+  - hyperagent.com
   - hyperbeam.com
+  - hyperliquid.xyz
   - hyperrate.com
   - hyperscan.io
   - hypothes.is
@@ -4238,14 +4682,15 @@ domain_suffix_set:
   - ichat.co.in
   - icij.org
   - icl-fi.org
-  - icloud.org
   - icloud.com
+  - icloud.org
   - icloude.com
   - icloudhome.com
   - icloudo.com
   - icloudo.de
   - icloudos.de
   - icoco.com
+  - icodrops.com
   - iconpaper.org
   - icons8.com
   - icsd.fiz-karlsruhe.de
@@ -4257,6 +4702,7 @@ domain_suffix_set:
   - idelreal.org
   - idemocracy.asia
   - identrust.com
+  - ideogram.ai
   - idlcoyote.com
   - idope.se
   - idouga.com
@@ -4280,6 +4726,7 @@ domain_suffix_set:
   - ifixit.com
   - ifjc.org
   - ifontcloud.com
+  - iframejav.com
   - ifreewares.com
   - ift.tt
   - ifuckedmy.mom
@@ -4299,8 +4746,10 @@ domain_suffix_set:
   - ihao.org
   - ihsd-mp4.pics
   - iicns.com
+  - iijav.com
   - iina.io
   - iirmll.com
+  - ijavhd.com
   - ikids.com
   - ikstar.com
   - ikwb.com
@@ -4388,6 +4837,7 @@ domain_suffix_set:
   - indiatoday.in
   - indiemerch.com
   - indienudes.com
+  - inflection.ai
   - infocert.digital
   - infocert.it
   - info-graf.fr
@@ -4439,12 +4889,16 @@ domain_suffix_set:
   - instapaper.com
   - instawank.com
   - instgram.com
+  - instinct.com
+  - -int.com
   - intagram.com
   - intagrm.com
   - intc.com
   - integral7.com
   - intercom.com
   - intercom.io
+  - intercomcdn.com
+  - interface.feedback
   - interimgov.org
   - internet.org
   - intescort.com
@@ -4455,12 +4909,14 @@ domain_suffix_set:
   - intuitlabs.com
   - intunewiki.com
   - investing.com
+  - invideo.io
   - invity.io
   - inxian.com
   - io.io
   - ioe.com
   - ioffergift.com
   - ios-icloud.com
+  - iotcentral.com
   - iownyour.org
   - ip.gs
   - ip.sb
@@ -4624,6 +5080,95 @@ domain_suffix_set:
   - jasa3dmax.com
   - jasmin.com
   - jasper.ai
+  - jav.app
+  - jav.com
+  - jav.com.co
+  - jav.dog
+  - jav.gallery
+  - jav.guru
+  - jav.la
+  - jav.land
+  - jav.place
+  - jav.sb
+  - jav.si
+  - jav.wine
+  - jav19.com
+  - jav24.com
+  - jav2be.com
+  - jav4you.org
+  - javakiba.org
+  - javbangers.com
+  - javbobo.com
+  - javbooks.com
+  - javbraze.com
+  - javbus.co
+  - javbus.com
+  - javbus22.com
+  - javbuz.com
+  - javcc.com
+  - javcl.com
+  - javcup.com
+  - javdb.com
+  - javdisk.com
+  - javdock.com
+  - javdoe.com
+  - javdoe.to
+  - javdove.com
+  - javfilms.com
+  - javfinder.ai
+  - javforme.ninja
+  - javfree.la
+  - javfree.sh
+  - javfv.com
+  - javgrown.com
+  - javhard.org
+  - javhaven.com
+  - javhd3x.com
+  - javhdhello.com
+  - javher.com
+  - javheroine.com
+  - javhihi.com
+  - javhip.com
+  - javhub.com
+  - javhuge.com
+  - javidol.org
+  - javjack.com
+  - javjunkies.com
+  - javkiki.com
+  - javleak.com
+  - jav-legend.com
+  - javlibrary.com
+  - javmany.com
+  - javmenu.com
+  - javmobile.mobi
+  - javmodel.com
+  - javmoo.com
+  - javmost.com
+  - javmost.cx
+  - javmuch.com
+  - javopen.co
+  - javout.co
+  - javpop.com
+  - javprice.com
+  - javpush.com
+  - javqd.com
+  - javquick.com
+  - javrank.com
+  - javrate.com
+  - javroot.com
+  - javscreens.com
+  - javseen.com
+  - javsx.com
+  - javtag.com
+  - javtasty.com
+  - javtiful.com
+  - javtrust.com
+  - javvids.com
+  - javwide.com
+  - javxspot.com
+  - javynow.com
+  - javzoo.com
+  - javzz.com
   - jb.gg
   - jbtalks.com
   - jbtalks.my
@@ -4647,6 +5192,7 @@ domain_suffix_set:
   - jetbrains.team
   - jetfuelapp.com
   - jetos.com
+  - jetski-webchannel.googleapis.com
   - jex.com
   - jfengtime.com
   - jfrog.com
@@ -4668,6 +5214,7 @@ domain_suffix_set:
   - jiji.com
   - jilhub.com
   - jimeng22.com
+  - jina.ai
   - jinbushe.org
   - jingpin.org
   - jingsim.org
@@ -4729,7 +5276,6 @@ domain_suffix_set:
   - joyclub.de
   - joymiihub.com
   - joyourself.com
-  - .jp
   - jpavcom.com
   - jpbabe.com
   - jpg4.pw
@@ -4750,11 +5296,14 @@ domain_suffix_set:
   - juggsjoy.com
   - juhuaren.com
   - juicytwink.com
+  - jules.google
+  - jules.google.com
   - juliamiles.com
   - juliepost.com
   - juliereyc.com
   - junauza.com
   - juoaa.com
+  - jup.ag
   - jupyter.org
   - justdied.com
   - justduckit.com
@@ -4778,6 +5327,7 @@ domain_suffix_set:
   - kaggle.io
   - kagyu.org
   - kagyu.org.za
+  - kaiber.ai
   - kaiyuan.de
   - kakao.com
   - kakao.vc
@@ -4853,6 +5403,9 @@ domain_suffix_set:
   - kik.com
   - kikdirty.com
   - killwall.com
+  - kilo.ai
+  - kilo.codes
+  - kimi.ai
   - kindgirls.com
   - kindle.com
   - kindle4rss.com
@@ -4873,6 +5426,10 @@ domain_suffix_set:
   - kinorium.com
   - kiro.dev
   - kismia.com
+  - kissjav.com
+  - kissjav.li
+  - kits.ai
+  - kitsstorage.com
   - kiwi.kz
   - kk.stream
   - kkbox.com
@@ -4895,6 +5452,7 @@ domain_suffix_set:
   - konachan.wjcodes.com
   - kone.com
   - koornk.com
+  - korbit.co.kr
   - korenan2.com
   - korewaeroi.com
   - koskade.com
@@ -4907,6 +5465,8 @@ domain_suffix_set:
   - kraken.com
   - kraken.onl
   - krakenjs.com
+  - krea.ai
+  - krisp.ai
   - krux.com
   - krymr.com
   - krypt.com
@@ -4932,6 +5492,7 @@ domain_suffix_set:
   - kundun1069.com
   - kurtmunger.com
   - kusocity.com
+  - kvantora.ai
   - kwok7.com
   - kwongwah.com.my
   - kynogon.com
@@ -4943,6 +5504,9 @@ domain_suffix_set:
   - labiennale.org
   - labo.wovs.tk
   - laborwatch.org
+  - labs.google
+  - labs.google.com
+  - labstailwind.pa.googleapis.com
   - lacomics.org
   - ladbrokes.com
   - ladies.com
@@ -4952,6 +5516,7 @@ domain_suffix_set:
   - lamayeshe.com
   - lamenhu.com
   - lamrim.com
+  - langchain.com
   - langsuirs.com
   - lantern.io
   - lanternal.com
@@ -4972,11 +5537,16 @@ domain_suffix_set:
   - law.com
   - laxd.com
   - lazymike.com
+  - lbank.com
   - lbctrl.com
   - lbkrs.com
   - lcgirls.com
+  - lcicat.org
+  - lcicollections.org
   - lcsmerch.com
   - ldstatic.com
+  - leakedmeat.com
+  - leakedzone.com
   - leancloud.com
   - ledger.com
   - leetcode.com
@@ -5008,7 +5578,9 @@ domain_suffix_set:
   - lexisnexis.com
   - lexuemei.com
   - lezpoo.com
+  - lf3-static.bytednsdoc.com
   - lfai.foundation
+  - lfj.gg
   - lflink.com
   - lflinkup.com
   - lflinkup.org
@@ -5030,8 +5602,11 @@ domain_suffix_set:
   - libsyn.com
   - licdn.com
   - lidecheng.com
+  - lido.fi
   - lifemiles.com
   - lifewire.com
+  - lightning.community
+  - lightning.engineering
   - lih.kg
   - lihkg.com
   - lihksnap.com
@@ -5044,6 +5619,8 @@ domain_suffix_set:
   - limbopro.com
   - limelight.com
   - lin.ee
+  - linc.com
+  - lindy.ai
   - lindylist.org
   - line.me
   - line-apps.com
@@ -5088,9 +5665,11 @@ domain_suffix_set:
   - live.com.au
   - livehdcams.com
   - livejasmin.com
+  - livekit.cloud
   - liveleak.com
   - livemint.com
   - livemodels.co
+  - liveperson.net
   - liverail.com
   - livestream.com
   - livevideo.com
@@ -5099,6 +5678,7 @@ domain_suffix_set:
   - liyuans.com
   - lizol.co.in
   - llama.com
+  - llamameta.net
   - lliusno.com
   - llnw.com
   - lmarena.ai
@@ -5106,6 +5686,7 @@ domain_suffix_set:
   - lmebooks.com
   - lmmbtc.com
   - lms01.com
+  - lmstudio.ai
   - lmsys.org
   - lncn.org
   - lnkd.in
@@ -5142,6 +5723,11 @@ domain_suffix_set:
   - lookpic.com
   - lorenzetti.com.br
   - lotcrap.com
+  - loudly.com
+  - loudme.ai
+  - lovable.app
+  - lovable.dev
+  - lovableproject.com
   - lovart.ai
   - loveavvip.com
   - lovegirls.cam
@@ -5151,6 +5737,7 @@ domain_suffix_set:
   - lovetvshow.com
   - lowiro.com
   - lpsg.com
+  - lpsnmedia.net
   - lputil.com
   - lrfz.com
   - lrip.org
@@ -5164,12 +5751,16 @@ domain_suffix_set:
   - lspimg.com
   - lss55.com
   - lsxszzg.com
+  - ltx.io
+  - ltx.studio
   - lua.org
   - luckyissue.com
   - luckysrv.de
   - ludepress.com
   - luke54.com
   - luke54.org
+  - luma.ai
+  - lumalabs.ai
   - lupm.org
   - lustery.com
   - lusthero.com
@@ -5228,6 +5819,10 @@ domain_suffix_set:
   - mageconf.com.ua
   - magento.com
   - magestic.com
+  - magiceden.io
+  - magicpath.ai
+  - magnific.ai
+  - magnific.com
   - mahabodhi.org
   - mail.com
   - mail.ru
@@ -5244,6 +5839,8 @@ domain_suffix_set:
   - makeeu.com
   - makeitopen.com
   - makemymood.com
+  - makerdao.com
+  - makersuite.google.com
   - maktoob.com
   - mamacitaz.com
   - mamingzhe.com
@@ -5269,6 +5866,7 @@ domain_suffix_set:
   - mansion.com
   - mansurfer.com
   - manta.com
+  - manus.ai
   - manus.im
   - manuscdn.com
   - manytoon.com
@@ -5299,6 +5897,7 @@ domain_suffix_set:
   - maskedip.com
   - masseffect.com
   - mastercad.com
+  - masternodes.online
   - mastodon.cloud
   - mastodon.host
   - mastodon.social
@@ -5351,9 +5950,14 @@ domain_suffix_set:
   - mcdonalds.se
   - mcfog.com
   - mcisco.com
+  - mcpservertest.online
   - mcreasite.com
   - mcrouter.org
   - mcstories.com
+  - mdex.co
+  - mdex.com
+  - mdex.me
+  - mdex.one
   - mdhcdn.com
   - mdialog.com
   - mdn.dev
@@ -5422,10 +6026,13 @@ domain_suffix_set:
   - meripet.com
   - meshmixer.com
   - meshrep.com
+  - meshy.ai
   - mesotw.com
   - messenger.com
   - meta.ai
   - meta.com
+  - metaaiusercontent.com
+  - metaaivm.com
   - metabora.io
   - metabrainz.org
   - metacafe.com
@@ -5442,6 +6049,7 @@ domain_suffix_set:
   - metro.taipei
   - metrotoons.com
   - mewe.com
+  - mexc.co
   - mexc.com
   - meyul.com
   - mfxmedia.com
@@ -5459,40 +6067,9 @@ domain_suffix_set:
   - mickybells.com
   - micoach.com
   - microbit.org
-  - .com
-  - 365.com
-  - adc.com
-  - ads.com
-  - affiliates.com
-  - cloud.com
-  - diplomados.com
-  - eca.com
-  - edge.com
-  - -falcon.io
-  - gamestack.com
-  - -give.com
-  - house.com
-  - -int.com
-  - iotcentral.com
-  - linc.com
-  - news.com
-  - news.org
-  - newskids.com
-  - newskids.org
-  - online.com
-  - online-p.com
-  - -ppe.com
-  - reactor.org
-  - ready.com
-  - sqlserver.com
-  - start.com
-  - stream.com
-  - teams.com
-  - tradein.com
-  - translator.com
-  - uwp.com
   - microvpn.com
   - micstl.com
+  - midjourney.com
   - midoushe.com
   - mihr.com
   - mihua.org
@@ -5557,6 +6134,7 @@ domain_suffix_set:
   - minilat.com
   - minilaval.com
   - minilondon.co
+  - minimax.io
   - mini-me.com
   - mini-oman.com
   - mini-qatar.com
@@ -5567,6 +6145,7 @@ domain_suffix_set:
   - minispace.com
   - miniusa.com
   - minnano-av.com
+  - mirage.app
   - miraheze.org
   - mirailab.tech
   - miroguide.com
@@ -5625,6 +6204,10 @@ domain_suffix_set:
   - moby.to
   - mochajs.org
   - mod.io
+  - modelcontextprotocol.com
+  - modelcontextprotocol.io
+  - modelcontextprotocol.net
+  - modelcontextprotocol.org
   - modeltv.com
   - modmyi.com
   - modoo.at
@@ -5671,6 +6254,8 @@ domain_suffix_set:
   - moomoo.com
   - moon.fm
   - moonbingo.com
+  - moonshot.ai
+  - moonvalley.com
   - morazzia.com
   - morbell.com
   - moresci.sale
@@ -5703,6 +6288,7 @@ domain_suffix_set:
   - mox.moe
   - moxing.mobi
   - moystoys.com
+  - mozilla.ai
   - mozilla.com
   - mozilla.org
   - moztw.org
@@ -5750,6 +6336,7 @@ domain_suffix_set:
   - mthruf.com
   - mtt.org
   - mtw.tl
+  - mubert.com
   - mubi.com
   - muchosucko.com
   - mucinex.co.nz
@@ -5763,11 +6350,17 @@ domain_suffix_set:
   - mummysgold.com
   - muncloud.dog
   - mundomais.com.br
+  - murf.ai
   - muscache.com
   - muscdn.com
+  - muse.ai
+  - musemuse.cn
+  - musical.ly
+  - musicgpt.com
   - musixmatch.com
   - mut.ch
   - muthead.com
+  - muthos.com
   - muyzorras.com
   - muzi.com
   - mvk.com
@@ -5775,6 +6368,7 @@ domain_suffix_set:
   - mwdbank.com
   - mxlogin.com
   - mxroute.com
+  - my.com
   - my.weibo.com
   - my13la.com
   - my1stflame.com
@@ -5802,6 +6396,7 @@ domain_suffix_set:
   - myddns.com
   - myeasytv.com
   - my-enema.com
+  - myetherwallet.com
   - myfbfans.com
   - myfin.bg
   - myfonts.com
@@ -5824,7 +6419,6 @@ domain_suffix_set:
   - mylust.com
   - mymaji.com
   - mymediarom.com
-  - my.com
   - myminiso.com
   - mymmode.com
   - mymoe.moe
@@ -5876,8 +6470,10 @@ domain_suffix_set:
   - namsisi.com
   - namu.wiki
   - nan-net.com
+  - nano.org
   - nanonamad.com
   - nanopool.org
+  - nansen.ai
   - nanyang.com
   - nanzao.com
   - naoconto.com
@@ -5978,8 +6574,10 @@ domain_suffix_set:
   - newhtbook.com
   - newipnow.com
   - newrelic.com
+  - news.com
   - news.com.au
   - news.net.au
+  - news.org
   - news18.com
   - newsadds.com.au
   - newsancai.com
@@ -5992,6 +6590,8 @@ domain_suffix_set:
   - newsdh.com
   - newsfeed.com
   - newshub.co.nz
+  - newskids.com
+  - newskids.org
   - newsmax.com
   - newsmax.in
   - newsmaxtv.com
@@ -6034,6 +6634,9 @@ domain_suffix_set:
   - nfscdict.com
   - nfsworld.com
   - nftables.org
+  - nftcalendar.io
+  - nftgo.io
+  - nftscan.com
   - nftstatic.com
   - ng.mil
   - nga.mil
@@ -6106,6 +6709,7 @@ domain_suffix_set:
   - nivodz.com
   - nixos.org
   - njactb.org
+  - njavtv.com
   - njuice.com
   - nke6.com
   - nlfreevpn.com
@@ -6125,11 +6729,13 @@ domain_suffix_set:
   - no-ip.com
   - no-ip.org
   - noisullifb.com
+  - noiz.ai
   - nokogiri.org
   - nokola.com
   - nomachine.com
   - nomulus.foo
   - nondh-room.mom
+  - nonfungible.com
   - nonstopfap.com
   - noodlevpn.com
   - nordstrom.com
@@ -6137,14 +6743,23 @@ domain_suffix_set:
   - norsk.mobi
   - norton.com
   - nos.nl
+  - notebook.google
+  - notebook.google.com
+  - notebooklm.google
+  - notebooklm.google.com
+  - notegpt.io
+  - notegpt.jp
   - notion.com
   - notion.new
   - notion.site
   - notion.so
+  - nousresearch.com
   - novafile.com
+  - novelai.net
   - novelasia.com
   - noveltrove.com
   - novids.com
+  - novita.ai
   - novojoy.com
   - novostrong.com
   - now.com
@@ -6152,6 +6767,7 @@ domain_suffix_set:
   - now.sh
   - now-ashare.com
   - nowe.com
+  - nowjav.com
   - nownews.com
   - now-tv.com
   - noxygames.com
@@ -6289,6 +6905,7 @@ domain_suffix_set:
   - nyaa.si
   - nyansa.com
   - nybooks.com
+  - nyctale.io
   - nyinfor.com
   - nypost.com
   - nypost.help
@@ -6304,6 +6921,7 @@ domain_suffix_set:
   - nzchinese.net.nz
   - oaistatic.com
   - oaistatsig.com
+  - oaiusercontent.com
   - oanda.com
   - oanencore.com
   - oann.com
@@ -6311,6 +6929,7 @@ domain_suffix_set:
   - oath.com
   - oauthz.com
   - objectarx.com
+  - observeit.net
   - obsrvbl.com
   - obutu.com
   - obyte.org
@@ -6362,6 +6981,7 @@ domain_suffix_set:
   - olevod.io
   - olevodtv.com
   - oli-school.com
+  - ollama.com
   - olumpo.com
   - omafotze.com
   - omaps.app
@@ -6387,6 +7007,7 @@ domain_suffix_set:
   - oneapi.io
   - onedumb.com
   - onefifteen.org
+  - onejav.com
   - onekey.so
   - onekeycn.com
   - onesiterip.com
@@ -6396,7 +7017,9 @@ domain_suffix_set:
   - onion.city
   - onion.ly
   - onionshare.org
+  - online.com
   - onlinecha.com
+  - online-p.com
   - only3x.com
   - onlyams.com
   - onlydudes.com
@@ -6416,13 +7039,21 @@ domain_suffix_set:
   - oopsforum.com
   - ooyala.com
   - op.gg
+  - opal.google
+  - opal.google.com
   - openai.com
+  - openai.com.cdn.cloudflare.net
+  - openai.org
+  - openaiapi-site.azureedge.net
+  - openaicom.imgix.net
+  - openaimerge.com
   - openallweb.com
   - openamt.com
   - openart.ai
   - openbase.com
   - opencas.io
   - openclaw.ai
+  - opencode.ai
   - opencreate.org
   - opencritic.com
   - opendns.com
@@ -6433,6 +7064,7 @@ domain_suffix_set:
   - openresty.org
   - opensea.io
   - opensource.guide
+  - openspec.dev
   - openssl.org
   - opensuse.org
   - opentech.fund
@@ -6446,7 +7078,9 @@ domain_suffix_set:
   - opte.org
   - optica.org
   - opticore.com
+  - optimism.io
   - optimumssl.com
+  - opus.pro
   - oracle
   - oracleimg.com
   - oranum.com
@@ -6477,11 +7111,13 @@ domain_suffix_set:
   - otbm.com
   - otcbtc.com
   - otnd.org
+  - otter.ai
   - otto.de
   - otzo.com
   - oudoll.com
   - ouo.io
   - ouplaw.com
+  - ourbit.com
   - ourdearamy.com
   - ourhobby.com
   - ouroath.com
@@ -6512,6 +7148,7 @@ domain_suffix_set:
   - oyax.com
   - oyeloca.com
   - oyghan.com
+  - oystermercury.top
   - ozchinese.com
   - ozeex.com
   - ozodi.org
@@ -6557,6 +7194,9 @@ domain_suffix_set:
   - paltalk.com
   - panasonic
   - panasonic.com
+  - pancake.xyz
+  - pancakeswap.com
+  - pancakeswap.finance
   - pandafan.pub
   - pandapow.co
   - pandora.com
@@ -6571,6 +7211,7 @@ domain_suffix_set:
   - parallels.com
   - paramount.com
   - pardot.com
+  - parity.io
   - parkansky.com
   - parkinfo.com
   - park-now.com
@@ -6671,9 +7312,12 @@ domain_suffix_set:
   - pervclips.com
   - petardas.com
   - petardashd.com.ve
+  - phantom.app
+  - phantom.com
   - phantomjs.org
   - phapluan.org
   - phayul.com
+  - phemex.com
   - pheonix.money
   - philborges.com
   - philly.com
@@ -6687,6 +7331,8 @@ domain_suffix_set:
   - phprcdn.com
   - phun.org
   - physiology.org
+  - pi.ai
+  - pi.dev
   - piaotia.com
   - picacg2022.com
   - picacgp.com
@@ -6707,6 +7353,7 @@ domain_suffix_set:
   - picturedip.com
   - picuki.com
   - pigav.com
+  - pika.art
   - pikpak.io
   - pin.it
   - pin6.com
@@ -6727,6 +7374,7 @@ domain_suffix_set:
   - pinoy-n.com
   - pinterest.com
   - pintool.com
+  - pionex.com
   - piposay.com
   - piratecams.com
   - piring.com
@@ -6744,6 +7392,7 @@ domain_suffix_set:
   - pixnet.in
   - pixplug.in
   - pixtronix.com
+  - pixverse.ai
   - pjgirls.com
   - pk.com
   - pki-post.ch
@@ -6755,6 +7404,7 @@ domain_suffix_set:
   - placemyad.com.au
   - placesdocs.com
   - planetsuzy.org
+  - plannotator.ai
   - play4free.com
   - playapex.com
   - play-asia.com
@@ -6764,6 +7414,7 @@ domain_suffix_set:
   - playerjs.io
   - playfab.com
   - playfabapi.com
+  - playground.com
   - playmation.com
   - playmeow.com
   - playno1.com
@@ -6794,6 +7445,7 @@ domain_suffix_set:
   - podcast.co
   - podwise.ai
   - poe.com
+  - poecdn.net
   - pogo.com
   - pogobeta.com
   - poi.moe
@@ -6804,8 +7456,11 @@ domain_suffix_set:
   - pokemonbw.com
   - pokemonvgc.com
   - pokerstars.com
+  - pollo.ai
   - poloniex.com
+  - poly.network
   - polygon.com
+  - polygonscan.com
   - polymarket.com
   - polymerhk.com
   - poofetish.com
@@ -6832,6 +7487,7 @@ domain_suffix_set:
   - postini.com
   - potato.im
   - potatso.com
+  - potentially.com
   - potvpn.com
   - povr.com
   - power.com
@@ -6843,6 +7499,7 @@ domain_suffix_set:
   - powershape.com
   - powersrv.de
   - pp.ua
+  - -ppe.com
   - ppe.lawyer
   - pplah.com
   - pplx.ai
@@ -6860,6 +7517,7 @@ domain_suffix_set:
   - prfct.co
   - priceless.com
   - priceless.org
+  - primeintellect.ai
   - primevideo.cc
   - primevideo.com
   - primevideo.info
@@ -6875,8 +7533,11 @@ domain_suffix_set:
   - private.com
   - privatevpn.com
   - privoxy.org
+  - proactivebackend-pa.googleapis.com
   - probit.com
+  - producer.ai
   - projectara.com
+  - projectjav.com
   - prompthero.com
   - pron.guru
   - property.com.au
@@ -6925,6 +7586,7 @@ domain_suffix_set:
   - pugpig-dev.com
   - pullfolio.co
   - pullfolio.com
+  - pump.fun
   - punishbang.com
   - punyu.com
   - pure18.com
@@ -6966,6 +7628,8 @@ domain_suffix_set:
   - python.org
   - pytorch.org
   - pzforever.skin
+  - q.eu-central-1.amazonaws.com
+  - q.us-east-1.amazonaws.com
   - q13.com
   - q13fox.com
   - qanote.com
@@ -6992,6 +7656,7 @@ domain_suffix_set:
   - qmzdd.com
   - qnap.com
   - qobuz.com
+  - qoder.com
   - qombol.com
   - qoo-app.com
   - qoos.com
@@ -7026,11 +7691,13 @@ domain_suffix_set:
   - quickbooks.com.br
   - quickbooks.fr
   - quickbooks.in
+  - quicknode.com
   - quicksrv.de
   - quicktake.video
   - quicktime.com
   - quicktime.com.au
   - quiksee.com
+  - quillbot.com
   - quiltmc.org
   - quip.com
   - quip-cdn.com
@@ -7054,6 +7721,7 @@ domain_suffix_set:
   - r18lu.com
   - r2.dev
   - ra.gg
+  - rabby.io
   - racked.com
   - radeon.com
   - radian6.com
@@ -7068,6 +7736,7 @@ domain_suffix_set:
   - radiovncr.com
   - radmin-vpn.com
   - rael.org
+  - rainbow.me
   - raindrop.io
   - rajwaphq.com
   - rakuten.com
@@ -7088,10 +7757,12 @@ domain_suffix_set:
   - rarbgprx.org
   - rarbgto.org
   - rarbgway.org
+  - rask.ai
   - raspbian.org
   - ratedgross.com
   - rawstory.com
   - raxcdn.com
+  - raydium.io
   - razer.com
   - razyboard.com
   - rb.com
@@ -7123,11 +7794,13 @@ domain_suffix_set:
   - react.com
   - reactjs.com
   - reactjs.org
+  - reactor.org
   - read01.com
   - read100.com
   - readdle.com
   - readmoo.com
   - readthedocs.io
+  - ready.com
   - readydown.com
   - rea-group.com
   - realclear.com
@@ -7142,6 +7815,7 @@ domain_suffix_set:
   - rebrandly.com
   - recoiljs.org
   - reconjet.com
+  - recraft.ai
   - redbubble.com
   - redbyhbo.com
   - redchinacn.org
@@ -7165,6 +7839,7 @@ domain_suffix_set:
   - refah-bank.ir
   - regex101.com
   - regiongold.com
+  - reka.ai
   - relateiq.com
   - renchead.com
   - renderos.com
@@ -7174,6 +7849,15 @@ domain_suffix_set:
   - rentry.co
   - renzhe.cloud
   - repe21.com
+  - repl.co
+  - repl.it
+  - replicate.com
+  - replicate.delivery
+  - replicateassets.com
+  - replika.com
+  - replit.app
+  - replit.com
+  - replit.dev
   - repo.new
   - repotama.com
   - repsils.no
@@ -7224,6 +7908,7 @@ domain_suffix_set:
   - road.com
   - roadblocks.com
   - road-crew.com
+  - robinfrontend-pa.googleapis.com
   - roblocks.com
   - roblox.cl
   - roblox.com
@@ -7254,6 +7939,7 @@ domain_suffix_set:
   - roloflix.com
   - rolsociety.org
   - roodo.com
+  - roomote.dev
   - rostaxi.org
   - rotten.com
   - rou.video
@@ -7290,6 +7976,9 @@ domain_suffix_set:
   - rumble.com
   - run.app
   - runbtx.com
+  - runninghub.ai
+  - runway.com
+  - runwayml.com
   - rupress.org
   - rushbee.com
   - rustdesk.com
@@ -7304,18 +7993,26 @@ domain_suffix_set:
   - s1heng.com
   - s8forum.com
   - sa.com
+  - saasexch.cc
+  - saasexch.co
+  - saasexch.com
+  - saasexch.info
+  - saasexch.io
   - saboom.com
   - sacduc.com
   - sacks.com
   - sadistic-v.com
   - sae.org
   - saerock.com
+  - safe.global
   - safebooru.org
   - safebrowsing.apple
   - safechat.com
+  - safepal.com
   - safervpn.com
   - sagernet.org
   - saiganak.com
+  - sakana.ai
   - sakuralive.com
   - sakya.org
   - salesforce.com
@@ -7329,6 +8026,7 @@ domain_suffix_set:
   - samsungosp.com
   - samsungqbe.com
   - samsungrs.com
+  - sandflow.ai
   - sandisk.ae
   - sandisk.com
   - sandisk.com.au
@@ -7400,6 +8098,7 @@ domain_suffix_set:
   - sciencemag.org
   - scieron.com
   - scitation.org
+  - scite.ai
   - scival.com
   - scmp.com
   - scoop.sh
@@ -7419,6 +8118,7 @@ domain_suffix_set:
   - seancody.com
   - seapuff.com
   - search.com
+  - searchgpt.com
   - seatguru.com
   - seattlefdc.com
   - secondns.at
@@ -7516,6 +8216,7 @@ domain_suffix_set:
   - shinychan.com
   - shitaotv.org
   - shithd.com
+  - shitjav.com
   - shixiao.org
   - shizhao.org
   - shkspr.mobi
@@ -7590,6 +8291,7 @@ domain_suffix_set:
   - silicagame.com
   - silkbook.com
   - silkengirl.com
+  - sillylittleguy.org
   - simcity.com
   - simgbb.com
   - simianx.ai
@@ -7702,6 +8404,7 @@ domain_suffix_set:
   - smhric.org
   - smith.edu
   - sm-miracle.com
+  - smoot.apple.com
   - smplace.com
   - smpte.org
   - s-msft.com
@@ -7727,6 +8430,7 @@ domain_suffix_set:
   - snjulebu.com
   - snowcorp.com
   - snowmiku.com
+  - snowtrace.io
   - sobees.com
   - soc.mil
   - socailcam.com
@@ -7757,6 +8461,8 @@ domain_suffix_set:
   - solveforx.com
   - somee.com
   - sonatype.org
+  - sonauto.ai
+  - soniox.com
   - soolakhi.com
   - sopcast.com
   - sopcast.org
@@ -7773,7 +8479,9 @@ domain_suffix_set:
   - soundcloud.cloud
   - soundcloud.com
   - soundon.fm
+  - soundraw.io
   - soup.io
+  - sourcegraph.com
   - sourcehut.org
   - south-plus.org
   - sou-tong.org
@@ -7786,6 +8494,7 @@ domain_suffix_set:
   - spacemail.com
   - spaceship.com
   - spacex.com
+  - spacexsi.com
   - spankbang.com
   - spankbang.party
   - spankbang1.com
@@ -7798,6 +8507,8 @@ domain_suffix_set:
   - spb.com
   - spcc-sp.com
   - spec.com
+  - speechify.ai
+  - speechify.com
   - speedify.com
   - speedrun.com
   - speedxtra.com
@@ -7807,6 +8518,7 @@ domain_suffix_set:
   - spicebar.de
   - spicevpn.com
   - spiceworks.com
+  - spicywriter.com
   - spideroak.com
   - spiderpool.com
   - spiegel.de
@@ -7830,6 +8542,7 @@ domain_suffix_set:
   - sproutcore.com
   - spyjinx.com
   - sqlite.org
+  - sqlserver.com
   - squ1.com
   - squarecdn.com
   - squareup.com
@@ -7844,6 +8557,7 @@ domain_suffix_set:
   - sshs.pw
   - ssl.com
   - ss-link.com
+  - sso.amazonaws.com
   - sspanel.org
   - ssplive.pw
   - sspro.ml
@@ -7858,9 +8572,12 @@ domain_suffix_set:
   - ssx3.com
   - st.com
   - st.luluku.pw
+  - stability.ai
+  - stableaudio.com
   - stackage.org
   - stackapps.com
   - stackauth.com
+  - stackblitz.com
   - stackexchange.com
   - stackmod.blog
   - stackoverflow.com
@@ -7874,9 +8591,11 @@ domain_suffix_set:
   - starfishfx.com
   - starfox.com
   - star-latam.com
+  - starling.zijieapi.com
   - starott.com
   - starp2p.com
   - starplus.com
+  - start.com
   - startpage.com
   - startpath.com
   - starwars.com
@@ -7884,6 +8603,7 @@ domain_suffix_set:
   - state.gov
   - static9.net.au
   - statically.io
+  - statsigapi.net
   - statuspage.io
   - staxus.com
   - stc.com.sa
@@ -7912,6 +8632,8 @@ domain_suffix_set:
   - sthoo.com
   - stickam.com
   - stickofjoy.com
+  - stitch.google.com
+  - stitch.withgoogle.com
   - stitcher.com
   - storesense.com
   - storify.com
@@ -7921,6 +8643,7 @@ domain_suffix_set:
   - stoweboyd.com
   - straitsx.com
   - stranabg.com
+  - stream.com
   - streamable.com
   - streamate.com
   - streema.com
@@ -7940,9 +8663,12 @@ domain_suffix_set:
   - stunnel.org
   - stupidcams.com
   - stweetly.com
+  - submagic.co
+  - submagic.pro
   - subscene.com
   - substack.com
   - successfn.com
+  - sudowrite.com
   - sugarsync.com
   - sugumiru18.com
   - suissl.com
@@ -7952,6 +8678,7 @@ domain_suffix_set:
   - sun.com
   - suno.ai
   - suno.com
+  - sunswap.com
   - suoluo.org
   - supchina.com
   - supercoach.com.au
@@ -7961,6 +8688,7 @@ domain_suffix_set:
   - supertop.co
   - superuser.com
   - superzooi.com
+  - supjav.com
   - supremacy.com
   - surface.com
   - surfeasy.com
@@ -8016,6 +8744,9 @@ domain_suffix_set:
   - synapse.org
   - syncback.com
   - synergyse.com
+  - synthesia.io
+  - synthetix.io
+  - syntx.ai
   - syosetu.com
   - sysresccd.org
   - sysub.com
@@ -8024,6 +8755,7 @@ domain_suffix_set:
   - t.me
   - t35.com
   - taa-usa.org
+  - tabnine.com
   - taboola.com
   - tacem.org
   - tafm.org
@@ -8044,6 +8776,7 @@ domain_suffix_set:
   - taknai.com
   - talentlens.com
   - talk853.com
+  - talkai.info
   - talkatone.com
   - talkboxapp.com
   - talkcc.com
@@ -8062,6 +8795,7 @@ domain_suffix_set:
   - tapanwap.com
   - tapatalk.com
   - tapbots.com
+  - tapnow.ai
   - taptap.io
   - taptotokyo.com
   - taradinhos.com
@@ -8074,6 +8808,8 @@ domain_suffix_set:
   - tascn.com.au
   - taste.com.au
   - tati-log.com
+  - tavily.com
+  - tavus.io
   - taweet.com
   - taxi69.com
   - tbcollege.org
@@ -8096,9 +8832,11 @@ domain_suffix_set:
   - tcpspeed.com
   - tcsofbc.org
   - tcsovi.org
+  - tdacestudio.com
   - tdesktop.com
   - tdm.com.mo
   - teachmyass.com
+  - teams.com
   - teamskeet.com
   - tearapeak.com
   - tech26.de
@@ -8165,6 +8903,7 @@ domain_suffix_set:
   - terrapeak.com
   - testipv6.de
   - testonfox.com
+  - tether.to
   - tew.org
   - textnow.com
   - texttobuy.org
@@ -8203,12 +8942,15 @@ domain_suffix_set:
   - thefind.com
   - thegay.com
   - thegly.com
+  - thegraph.com
   - theguardian.com
   - thehindu.com
   - theinitium.com
   - thekarups.com
   - thelancet.com
+  - theleakbay.com
   - theman.in
+  - themeforest.net
   - themercury.com.au
   - themoviedb.org
   - thenextweb.com
@@ -8225,6 +8967,7 @@ domain_suffix_set:
   - thesun.ie
   - thetatoken.org
   - thethothub.com
+  - thetie.io
   - thetimes.ie
   - thetinhat.com
   - thetranny.com
@@ -8238,6 +8981,7 @@ domain_suffix_set:
   - theync.com
   - thieme.de
   - thinkgeek.com
+  - thinkingmachines.ai
   - thirdmill.org
   - thirdns.de
   - thisav.com
@@ -8294,9 +9038,25 @@ domain_suffix_set:
   - tiktok.com
   - tiktok.in
   - tik-tokapi.com
+  - tiktokapis.com
   - tiktokcdn.com
+  - tiktokcdn-eu.com
+  - tiktokcdn-eu.net
+  - tiktokcdn-in.com
+  - tiktokcdn-us.com
+  - tiktokd.net
+  - tiktokd.org
+  - tiktokforbusiness.com
+  - tiktokglobalshop.com
+  - tiktokglobalshopv.com
+  - tiktokmusic.app
   - tiktokshop.com
+  - tiktokstaticb.com
+  - tiktok-usts.net
   - tiktokv.com
+  - tiktokv.eu
+  - tiktokv.us
+  - tiktokw.us
   - tilda.ws
   - tildaapi.com
   - tildacdn.com
@@ -8331,6 +9091,7 @@ domain_suffix_set:
   - tittykings.com
   - tjsbfj.com
   - tl.gd
+  - tlivecdn.com
   - tlivepush.com
   - tm.org
   - tmagazine.com
@@ -8347,11 +9108,16 @@ domain_suffix_set:
   - tnp.org
   - tnt-ea.com
   - tochka.com
+  - today.ai
   - todoist.com
+  - together.ai
+  - together.xyz
   - togetter.com
   - toggleable.com
   - token.im
   - tokenlon.im
+  - tokenpocket.pro
+  - tokenterminal.com
   - tokyo-247.com
   - tokyocn.com
   - tokyo-hot.com
@@ -8359,11 +9125,13 @@ domain_suffix_set:
   - tomsguide.com
   - ton.org
   - tonec.com
+  - tonscan.org
   - toodoc.com
   - toolforge.org
   - toon-3d.com
   - top10vpn.com
   - top81.ws
+  - topazlabs.com
   - topbtc.com
   - topchats.com
   - topcoder.com
@@ -8380,6 +9148,7 @@ domain_suffix_set:
   - torvpn.com
   - tospotify.com
   - totalvpn.com
+  - totoleak.com
   - touchid.wang
   - toutapp.com
   - toutiaoabc.com
@@ -8396,12 +9165,17 @@ domain_suffix_set:
   - tracfone.com
   - tracker.gg
   - tracker.network
+  - tradein.com
+  - traderjoexyz.com
   - tradeup.com
   - tradevip1.com
   - tradingview.com
   - trae.ai
+  - trae-api-sg.mchost.guru
+  - traecdn.ai
   - trannygem.com
   - trans500.com
+  - translator.com
   - travelex.be
   - travelex.bh
   - travelex.co.in
@@ -8418,6 +9192,7 @@ domain_suffix_set:
   - travelexae.com
   - travelexch.com
   - trbcdn.net
+  - treblo.com
   - trello.com
   - trendmicro.com
   - trendsmap.com
@@ -8427,10 +9202,12 @@ domain_suffix_set:
   - trickip.org
   - trimondi.de
   - triokini.com
+  - tripo3d.ai
   - trithucvn.org
   - trmini.com
   - tronlink.org
   - tronscan.org
+  - tron-sg.bytelemon.com
   - trouw.nl
   - trt.net.tr
   - trtworld.com
@@ -8446,6 +9223,7 @@ domain_suffix_set:
   - trusteddwg.com
   - trustisfps.com
   - trustsign.ch
+  - trustwalletapp.com
   - trustwave.com
   - truveo.com
   - truyenkk1.com
@@ -8456,6 +9234,7 @@ domain_suffix_set:
   - tryboobs.com
   - trycuckold.com
   - trydesign.com
+  - tryjuice.ai
   - tryquinn.com
   - tryrating.com
   - ts.la
@@ -8469,11 +9248,14 @@ domain_suffix_set:
   - tsundora.com
   - tsuradou.noonvob.com
   - tsyum.com
+  - ttadsmanager.com
   - ttapis.com
   - ttcdn-us.com
   - ttdns2.com
   - tteshop.com
   - ttlivecdn.com
+  - ttoversea.net
+  - ttoverseaus.net
   - tt-rss.org
   - ttvnw.net
   - ttwebview.com
@@ -8632,8 +9414,10 @@ domain_suffix_set:
   - txvlog.com
   - tycool.com
   - typcn.com
+  - typecast.ai
   - typekit.com
   - typepad.com
+  - typesafe.ai
   - typeset.io
   - typesquare.com
   - typography.com
@@ -8665,6 +9449,7 @@ domain_suffix_set:
   - udemycdn.com
   - uderzo.it
   - udfs.com
+  - udio.com
   - udn.com
   - udnbkk.com
   - udndata.com
@@ -8680,7 +9465,6 @@ domain_suffix_set:
   - ui-portal.de
   - uisp.com
   - ujizzcn.com
-  - .uk
   - uk.to
   - ukipad.com
   - uku.im
@@ -8702,6 +9486,7 @@ domain_suffix_set:
   - unblock-us.com
   - uncams.com
   - underlords.com
+  - undetectable.ai
   - unicode.org
   - unirule.cloud
   - unisat.io
@@ -8799,6 +9584,7 @@ domain_suffix_set:
   - uux68.com
   - uverse.com
   - uwants.com
+  - uwp.com
   - uyghuraa.org
   - uyghurbiz.org
   - uyghur-j.org
@@ -8809,6 +9595,8 @@ domain_suffix_set:
   - v.gd
   - v.recipes
   - v.roucdn
+  - v0.app
+  - v0.dev
   - v2.help
   - v2.hysteria.network
   - v2ex.co
@@ -8866,6 +9654,7 @@ domain_suffix_set:
   - velasync.com
   - velatest.com
   - velocloud.com
+  - velodrome.finance
   - velostrata.com
   - venchina.com
   - vendu.com
@@ -8887,6 +9676,7 @@ domain_suffix_set:
   - versly.com
   - verybs.com
   - vevo.com
+  - vfat.tools
   - vforhotels.com
   - vfsforgit.com
   - vfsforgit.org
@@ -8905,6 +9695,7 @@ domain_suffix_set:
   - viacomcbs.com
   - viber.co
   - viber.com
+  - vibes.ai
   - vidble.com
   - video01.org
   - videobam.com
@@ -8918,6 +9709,7 @@ domain_suffix_set:
   - vidown.com
   - viet69.dev
   - viewgals.com
+  - viggle.ai
   - vigorgame.com
   - vikacg.com
   - vilavpn.com
@@ -8956,6 +9748,7 @@ domain_suffix_set:
   - visaplus.com
   - visb.org
   - vital247.org
+  - vitalik.ca
   - vitukali.com
   - viu.com
   - vivaldi.com
@@ -8963,6 +9756,7 @@ domain_suffix_set:
   - vixen.com
   - vixvids.to
   - vizvaz.com
+  - vjav.com
   - vk.com
   - vk.company
   - vk.design
@@ -9031,6 +9825,7 @@ domain_suffix_set:
   - voxer.com
   - voxmedia.com
   - voy.com
+  - voyageai.com
   - voyeureye.com
   - voyeurhit.com
   - voyeurpapa.com
@@ -9111,6 +9906,8 @@ domain_suffix_set:
   - waiwaier.com
   - wal.co
   - wallet.com
+  - walletconnect.com
+  - walletconnect.org
   - wallmama.com
   - wallornot.org
   - wallproxy.com
@@ -9152,8 +9949,10 @@ domain_suffix_set:
   - watchespn.com
   - watchinese.com
   - watchmygf.to
+  - watchtheburn.com
   - wattpad.com
   - waveomoney.com.mm
+  - wavespeed.ai
   - way.org
   - waybig.com
   - waymo.com
@@ -9164,6 +9963,7 @@ domain_suffix_set:
   - wbgames.com
   - wbinsights.com
   - wbrks.com
+  - wbtc.network
   - wbvm4s.com
   - wd.bible
   - wd.com
@@ -9173,6 +9973,7 @@ domain_suffix_set:
   - wearehairy.com
   - wearn.com
   - weather
+  - weavy.ai
   - web.app
   - web.dev
   - web.nebula-emby.com
@@ -9210,6 +10011,7 @@ domain_suffix_set:
   - webvisor.org
   - weebly.com
   - -week.com
+  - weex.com
   - wefong.com
   - weiboleak.com
   - weights.com
@@ -9249,6 +10051,7 @@ domain_suffix_set:
   - whichav.video
   - whimn.com.au
   - whippedass.com
+  - whitebit.com
   - who.int
   - wholefoods.com
   - whonix.org
@@ -9356,6 +10159,7 @@ domain_suffix_set:
   - woolite.com
   - woolite.pl
   - woolyss.com
+  - woox.io
   - wordpress.com
   - wordpress.org
   - work2icu.org
@@ -9366,6 +10170,7 @@ domain_suffix_set:
   - workplace.com
   - worldcat.org
   - worldhack.com
+  - worldlabs.ai
   - wow.com
   - wowgirls.com
   - wowhead.com
@@ -9677,6 +10482,7 @@ domain_suffix_set:
   - youmaker.com
   - youmind.ai
   - youmind.com
+  - youmind.site
   - younger19.com
   - youpai.org
   - yourassbig.com
@@ -9784,6 +10590,7 @@ domain_suffix_set:
   - zdassets.com
   - zdnet.com
   - zdnet.redvideo.io
+  - zed.dev
   - zee.com
   - zee5.com
   - zee5.in
@@ -9807,6 +10614,7 @@ domain_suffix_set:
   - zenodo.org
   - zeplin.dev
   - zeplin.io
+  - zerion.io
   - zerohedge.com
   - zeronet.io
   - zert.ch
@@ -9838,6 +10646,8 @@ domain_suffix_set:
   - zishy.com
   - zkaip.com
   - zkiz.com
+  - zkscan.io
+  - zksync.io
   - z-lib.fm
   - z-lib.fo
   - z-lib.gd
@@ -9903,129 +10713,6 @@ domain_suffix_set:
   - zzgays.com
   - zzux.com
   - zzycdz.com
-  - 11jav.com
-  - 24hjav.com
-  - 51jav.org
-  - battlelog.com
-  - battleye.com
-  - cheap-nike.com
-  - cosplayjav.pl
-  - eotarchive.org
-  - fbjav.com
-  - finish.com
-  - finishinfo.com
-  - finishwin.be
-  - freejavbt.com
-  - gfarchive.com
-  - gfleaks.com
-  - ggjav.com
-  - hornyjav.com
-  - hpjav.com
-  - iframejav.com
-  - iijav.com
-  - ijavhd.com
-  - jav.app
-  - jav.com
-  - jav.com.co
-  - jav.dog
-  - jav.gallery
-  - jav.guru
-  - jav.la
-  - jav.land
-  - jav.place
-  - jav.sb
-  - jav.si
-  - jav.wine
-  - jav19.com
-  - jav24.com
-  - jav2be.com
-  - jav4you.org
-  - javakiba.org
-  - javbangers.com
-  - javbobo.com
-  - javbooks.com
-  - javbraze.com
-  - javbus.co
-  - javbus.com
-  - javbus22.com
-  - javbuz.com
-  - javcc.com
-  - javcl.com
-  - javcup.com
-  - javdb.com
-  - javdisk.com
-  - javdock.com
-  - javdoe.com
-  - javdoe.to
-  - javdove.com
-  - javfilms.com
-  - javfinder.ai
-  - javforme.ninja
-  - javfree.la
-  - javfree.sh
-  - javfv.com
-  - javgrown.com
-  - javhard.org
-  - javhaven.com
-  - javhd3x.com
-  - javhdhello.com
-  - javher.com
-  - javheroine.com
-  - javhihi.com
-  - javhip.com
-  - javhub.com
-  - javhuge.com
-  - javidol.org
-  - javjack.com
-  - javjunkies.com
-  - javkiki.com
-  - javleak.com
-  - jav-legend.com
-  - javlibrary.com
-  - javmany.com
-  - javmenu.com
-  - javmobile.mobi
-  - javmodel.com
-  - javmoo.com
-  - javmost.com
-  - javmost.cx
-  - javmuch.com
-  - javopen.co
-  - javout.co
-  - javpop.com
-  - javprice.com
-  - javpush.com
-  - javqd.com
-  - javquick.com
-  - javrank.com
-  - javrate.com
-  - javroot.com
-  - javscreens.com
-  - javseen.com
-  - javsx.com
-  - javtag.com
-  - javtasty.com
-  - javtiful.com
-  - javtrust.com
-  - javvids.com
-  - javwide.com
-  - javxspot.com
-  - javynow.com
-  - javzoo.com
-  - javzz.com
-  - kissjav.com
-  - kissjav.li
-  - leakedmeat.com
-  - leakedzone.com
-  - njavtv.com
-  - nowjav.com
-  - onejav.com
-  - projectjav.com
-  - shitjav.com
-  - supjav.com
-  - theleakbay.com
-  - totoleak.com
-  - vjav.com
 domain_keyword_set:
   - 12diasderegalosdeitunes
   - 18comic
@@ -10037,10 +10724,11 @@ domain_keyword_set:
   - adobe
   - airwick
   - akamai
+  - alkalimakersuite-pa.clients6.google.com
   - alphabet
   - alphera
-  - amazon
   - amateur
+  - amazon
   - apiproxy-device-prod-nlb-
   - appledaily
   - autodesk
@@ -10059,6 +10747,7 @@ domain_keyword_set:
   - bloomberg
   - bmw
   - bridgestone
+  - bytedance.map.
   - calgon
   - canon
   - chatgpt-async-webps-prod
@@ -10087,6 +10776,7 @@ domain_keyword_set:
   - gmail
   - google
   - huffingtonpost
+  - huobi
   - ieee
   - ikea
   - instagram
@@ -10094,17 +10784,19 @@ domain_keyword_set:
   - ipod
   - macbook
   - mastercard
+  - metamask
   - mini-connected
   - monsterbeat
   - myfox
   - netflixdnstest
   - nicegram
   - nike
+  - okx
   - onedrive
-  - porn
   - openai
   - paypal
   - pinterest
+  - porn
   - res.cloudinary.com
   - sci-hub
   - sex
@@ -10119,7 +10811,10 @@ domain_keyword_set:
   - tiktokcdn
   - tiktokcdn-
   - -tiktokcdn-com
+  - ttcdn-tos.
+  - ttlivecdn.com.
   - ttvnw
+  - tube
   - twimg
   - twitter
   - uk-live
@@ -10131,16 +10826,15 @@ domain_keyword_set:
   - volvotrucks
   - whatsapp
   - xnxx
+  - xvideo
   - xxx-
   - xxxp
   - xxxs
   - xxxt
   - xxxv
-  - xvideo
   - yahoo
   - yandex
   - youtube
-  - tube
 asn_set:
   - "AS211157"
   - "AS44907"
@@ -10153,6 +10847,7 @@ ip_cidr_set:
   - 101.101.160.0/20
   - 101.32.118.0/23
   - 101.32.96.0/20
+  - 102.132.96.0/20
   - 103.2.28.0/22
   - 103.226.96.0/22
   - 103.246.56.0/22
@@ -10272,6 +10967,7 @@ ip_cidr_set:
   - 125.6.149.0/24
   - 125.6.190.0/24
   - 129.134.0.0/17
+  - 129.146.3.78/32
   - 13.251.24.0/24
   - 13.251.41.0/24
   - 13.32.0.0/15
@@ -10284,9 +10980,14 @@ ip_cidr_set:
   - 147.92.128.0/17
   - 149.154.160.0/20
   - 157.240.0.0/17
+  - 157.240.192.0/18
   - 158.85.224.160/27
   - 158.85.46.128/27
   - 158.85.5.192/27
+  - 160.79.104.0/21
+  - 163.70.128.0/17
+  - 163.77.132.0/23
+  - 163.77.136.0/23
   - 169.45.248.118/32
   - 17.252.156.0/24
   - 17.252.157.0/24
@@ -10321,6 +11022,7 @@ ip_cidr_set:
   - 185.42.204.0/22
   - 185.60.216.0/22
   - 185.76.151.0/24
+  - 185.89.216.0/22
   - 185.9.188.0/22
   - 192.108.239.0/24
   - 192.133.76.0/22
@@ -10429,6 +11131,18 @@ ip_cidr_set:
   - 54.85.0.0/16
   - 54.86.0.0/16
   - 54.93.0.0/16
+  - 57.141.0.0/24
+  - 57.141.10.0/24
+  - 57.141.12.0/23
+  - 57.141.14.0/24
+  - 57.141.16.0/22
+  - 57.141.2.0/23
+  - 57.141.20.0/24
+  - 57.141.22.0/24
+  - 57.141.24.0/24
+  - 57.141.4.0/23
+  - 57.141.6.0/24
+  - 57.141.8.0/24
   - 64.120.128.0/17
   - 64.23.132.171/32
   - 66.197.128.0/17
@@ -10437,6 +11151,7 @@ ip_cidr_set:
   - 67.220.91.15/32
   - 67.220.91.18/32
   - 67.220.91.23/32
+  - 69.171.224.0/19
   - 69.195.160.0/19
   - 69.53.224.0/19
   - 69.63.176.0/20
@@ -10454,6 +11169,12 @@ ip_cidr_set:
   - 82.145.208.0/20
   - 87.250.224.0/19
   - 91.105.192.0/23
+  - 91.108.12.0/22
+  - 91.108.16.0/22
+  - 91.108.20.0/22
+  - 91.108.4.0/22
+  - 91.108.56.0/22
+  - 91.108.8.0/22
   - 91.203.97.0/24
   - 93.158.128.0/18
   - 94.24.36.0/24
@@ -10464,28 +11185,3 @@ ip_cidr_set:
   - 99.181.80.0/21
   - 99.181.88.0/21
   - 99.181.96.0/19
-  - 102.132.96.0/20
-  - 157.240.192.0/18
-  - 163.70.128.0/17
-  - 185.89.216.0/22
-  - 69.171.224.0/19
-  - 57.141.0.0/24
-  - 57.141.2.0/23
-  - 57.141.4.0/23
-  - 57.141.6.0/24
-  - 57.141.8.0/24
-  - 57.141.10.0/24
-  - 57.141.12.0/23
-  - 57.141.14.0/24
-  - 57.141.16.0/22
-  - 57.141.20.0/24
-  - 57.141.22.0/24
-  - 57.141.24.0/24
-  - 163.77.132.0/23
-  - 163.77.136.0/23
-  - 91.108.4.0/22
-  - 91.108.8.0/22
-  - 91.108.12.0/22
-  - 91.108.16.0/22
-  - 91.108.20.0/22
-  - 91.108.56.0/22
